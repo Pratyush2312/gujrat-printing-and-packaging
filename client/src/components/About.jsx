@@ -1,9 +1,8 @@
 import { ArrowUpRight } from "lucide-react";
-import image from '../images/about.jpeg'
 const About = () => {
   return (
     <section id="about" className="bg-white px-6 py-20 md:px-12 md:py-28">
-      <div className="mx-auto grid max-w-[1400px] grid-cols-1 items-center gap-12 lg:grid-cols-2 lg:gap-20">
+      <div className="mx-auto grid max-w-350 grid-cols-1 items-center gap-12 lg:grid-cols-2 lg:gap-20">
         <div>
           <span className="text-xs font-semibold uppercase tracking-[0.15em] text-[#B5121B]">
             About Us
@@ -36,7 +35,7 @@ const About = () => {
 
         <div className="aspect-5/4 overflow-hidden bg-white">
           <img
-            src={image}
+            src="/images/about.jpeg"
             alt="Perfume bottle collection"
             loading="lazy"
             className="h-full w-full object-contain"

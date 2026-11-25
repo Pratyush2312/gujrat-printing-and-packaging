@@ -1,1 +1,21 @@
 @import 'tailwindcss';
+@import "tatva-ui/style.css";
+
+@theme {
+    --color-brand-red: #D71920;
+}
+
+.position-button {
+    border: 1px solid var(--color-brand-red);
+    display: inline-flex;
+    align-items: center;
+    font: bolder;
+    font-size: x-small;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    
+}
+
+.position-button .velmora-position-aware__text {
+    mix-blend-mode: normal;
+}

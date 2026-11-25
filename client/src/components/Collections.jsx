@@ -1,57 +1,54 @@
 import { ArrowUpRight, Plus } from "lucide-react";
 import React from "react";
-import collection1 from '../images/collections/20-30ml.png'
-import collection2 from '../images/collections/50ml.jpeg'
-import collection3 from "../images/collections/100ml.jpeg"
-import collection4 from "../images/collections/fancy.jpeg"
-import collection5 from "../images/collections/mini.png"
-import collection6 from "../images/collections/caps.jpeg"
+import { PositionAwareButton } from 'tatva-ui';
+import { useNavigate } from 'react-router';
 const collections = [
   {
     number: "01",
     name: "20–30ml Bottles",
     description: "Perfume bottles in a range of shapes and finishes.",
-    image: collection1,
+    image: "images/collections/20-30ml.png",
     category: "20-30ml",
   },
   {
     number: "02",
     name: "50–60ml Bottles",
     description: "Glass perfume bottles for standard fragrance packaging.",
-    image: collection2,
+    image: "images/collections/50ml.jpeg",
     category: "50-60ml",
   },
   {
     number: "03",
     name: "100ml Bottles",
     description: "A selection of larger-capacity perfume bottles.",
-    image: collection3,
+    image: "images/collections/100ml.jpeg",
     category: "100ml",
   },
   {
     number: "04",
     name: "Fancy Perfume Bottles",
     description: "Decorative bottles in unique designs and colours.",
-    image: collection4,
+    image: "images/collections/fancy.jpeg",
     category: "fancy",
   },
   {
     number: "05",
     name: "Mini & Tester Bottles",
     description: "1–15ml bottles for testers, samples and travel sizes.",
-    image: collection5,
+    image: "images/collections/mini.png",
     category: "mini",
   },
   {
     number: "06",
     name: "Perfume Caps",
     description: "Decorative caps in various styles and finishes.",
-    image: collection6,
+    image: "images/collections/caps.jpeg",
     category: "caps",
   },
 ];
 
 const Collections = () => {
+  const navigate = useNavigate();
   return (
     <section id="collections" className="bg-white px-6 py-20 md:px-12 md:py-28">
       <div className="mx-auto max-w-[1500px]">
@@ -115,14 +112,20 @@ const Collections = () => {
             </a>
           ))}
         </div>
-
         <div className="mt-16 flex justify-center">
-          <a
-            href="/catalogue"
-            className="inline-flex items-center gap-5 border border-[#B5121B] px-8 py-4 text-xs font-semibold uppercase tracking-[0.1em] text-[#B5121B] transition-colors hover:bg-[#B5121B] hover:text-white">
-            View Complete Catalogue
-            <ArrowUpRight size={17} />
-          </a>
+          <PositionAwareButton
+            fillColor="#B5121B"
+            textColor="#B5121B"
+            hoverTextColor="#ffffff"
+            duration={400}
+            className="position-button">
+            <span
+              onClick={()=>navigate('/catalogue')}
+              className="inline-flex items-center gap-3">
+              View Complete Catalogue
+              <ArrowUpRight size={17} />
+            </span>
+          </PositionAwareButton>
         </div>
       </div>
     </section>

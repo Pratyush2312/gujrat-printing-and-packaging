@@ -1,13 +1,13 @@
 import React from "react";
 import { createBrowserRouter, RouterProvider } from "react-router";
 import Catalogue from "./../pages/Catalogue";
-import App from "../pages/App";
+import Landing from "../pages/Landing";
 
 const AppRoutes = () => {
   const router = createBrowserRouter([
     {
       path: "/",
-      element: <App />,
+      element: <Landing />,
     },
     {
       path: "/catalogue",

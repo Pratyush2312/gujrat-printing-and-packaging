@@ -1,9 +1,7 @@
 import { useEffect, useRef, useState } from "react";
-import { ArrowUpRight, ArrowDown, Menu, X, Plus } from "lucide-react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Hero from "../components/Hero";
-import ArrowLink from "../components/ArrowLink";
 import About from "../components/About";
 import Craft from "../components/Craft";
 import Contact from '../components/Contact';
@@ -11,24 +9,7 @@ import Collections from "../components/Collections";
 
 gsap.registerPlugin(ScrollTrigger);
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-export default function App() {
+export default function Landing() {
   useEffect(() => {
     const ctx = gsap.context(() => {
       gsap.utils.toArray(".reveal").forEach((element) => {

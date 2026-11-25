@@ -9,7 +9,6 @@ import {
 } from "lucide-react";
 import productsData from "../data/products.json";
 
-const RED = "#B5121B";
 
 const categories = [
   { label: "All Products", value: "all" },
@@ -60,6 +59,7 @@ const products = (
 ).map((product, index) => ({
   ...product,
   id: product.id || `product-${index}`,
+  capacity: product.capacity || [],
   name: product.name || `Product ${index + 1}`,
   categoryKey: getCategory(product.category),
   image: product.image || product.imagePath || "",
@@ -71,7 +71,7 @@ function ProductCard({ product, onView }) {
       <button
         type="button"
         onClick={() => onView(product)}
-        className="relative block aspect-square w-full overflow-hidden border border-[#E9E9E9] bg-[#F8F8F8] p-4">
+        className="relative block aspect-square w-full overflow-hidden border border-[#E9E9E9] bg-white p-4">
         {product.image ? (
           <img
             src={product.image}
@@ -100,7 +100,7 @@ function ProductCard({ product, onView }) {
         <button
           type="button"
           onClick={() => onView(product)}
-          className="text-left text-[15px] font-medium text-[#222] hover:text-[#B5121B]">
+          className="text-left text-[15px] font-medium text-[#222] hover:text-brand-red">
           {product.name}
         </button>
 
@@ -112,7 +112,7 @@ function ProductCard({ product, onView }) {
           <button
             type="button"
             onClick={() => onView(product)}
-            className="text-xs font-medium text-[#B5121B] hover:underline">
+            className="text-xs font-medium text-brand-red hover:underline">
             View Details
           </button>
         </div>
@@ -141,7 +141,6 @@ function ProductModal({ product, onClose }) {
   }, [product, onClose]);
 
   if (!product) return null;
-
   // Confirm the business WhatsApp number before publishing.
   const phone = "918240155462";
 
@@ -165,11 +164,11 @@ function ProductModal({ product, onClose }) {
         <button
           onClick={onClose}
           aria-label="Close product details"
-          className="absolute right-4 top-4 z-10 flex h-9 w-9 items-center justify-center bg-white text-black">
+          className="absolute right-4 top-4 z-10 flex h-9 w-9 items-center justify-center bg-white text-black hover:bg-brand-red hover:text-white transition-colors duration-150">
           <X size={20} />
         </button>
 
-        <div className="flex min-h-[300px] items-center justify-center bg-[#F7F7F7] p-8 md:min-h-[470px]">
+        <div className="flex min-h-[300px] items-center justify-center bg-white p-8 md:min-h-[470px]">
           {product.image ? (
             <img
               src={product.image}
@@ -182,7 +181,7 @@ function ProductModal({ product, onClose }) {
         </div>
 
         <div className="flex flex-col justify-center p-7 md:p-10">
-          <span className="text-xs font-semibold uppercase tracking-[0.12em] text-[#B5121B]">
+          <span className="text-xs font-semibold uppercase tracking-[0.12em] text-brand-red">
             Product Details
           </span>
 
@@ -203,11 +202,17 @@ function ProductModal({ product, onClose }) {
 
             <div className="flex justify-between gap-4 py-4 text-sm">
               <span className="text-[#888]">Capacity</span>
-              <span className="text-[#222]">
-                {getCapacity(product) || "On enquiry"}
-              </span>
-            </div>
 
+              <div className="flex gap-2">
+                {product.capacity?.map((cap, index) => {
+                  return (
+                    <span key={index} className="text-[#222]">
+                      {cap || "On enquiry"}
+                    </span>
+                  );
+                })}
+              </div>
+            </div>
             <div className="flex justify-between gap-4 py-4 text-sm">
               <span className="text-[#888]">Pricing</span>
               <span className="text-[#222]">On request</span>
@@ -223,7 +228,7 @@ function ProductModal({ product, onClose }) {
             href={`https://wa.me/${phone}?text=${message}`}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-8 flex items-center justify-between bg-[#B5121B] px-6 py-4 text-sm font-semibold text-white transition-colors hover:bg-[#951018]">
+            className="mt-8 flex items-center justify-between bg-brand-red px-6 py-4 text-sm font-semibold text-white transition-colors hover:bg-[#951018]">
             Enquire on WhatsApp
             <ArrowUpRight size={18} />
           </a>
@@ -285,19 +290,19 @@ export default function Catalogue() {
       <section className="border-b border-[#E8E8E8] bg-[#FAFAFA] px-6 pb-14 pt-36 md:px-12 md:pb-20">
         <div className="mx-auto max-w-[1400px]">
           <div className="mb-5 flex items-center gap-2 text-xs text-[#999]">
-            <a href="/" className="hover:text-[#B5121B]">
+            <a href="/" className="hover:text-brand-red">
               Home
             </a>
             <span>/</span>
-            <span className="text-[#B5121B]">Catalogue</span>
+            <span className="text-brand-red">Catalogue</span>
           </div>
 
-          <span className="text-xs font-semibold uppercase tracking-[0.15em] text-[#B5121B]">
+          <span className="text-xs font-semibold uppercase tracking-[0.15em] text-brand-red">
             Gujrat Printing and Packaging
           </span>
 
           <h1 className="mt-4 text-5xl font-semibold tracking-[-0.06em] md:text-7xl">
-            Product Catalogue<span className="text-[#B5121B]">.</span>
+            Product Catalogue<span className="text-brand-red">.</span>
           </h1>
 
           <p className="mt-6 max-w-xl text-[15px] leading-7 text-[#777]">
@@ -336,7 +341,7 @@ export default function Catalogue() {
                   placeholder="Search products..."
                   value={search}
                   onChange={(e) => setSearch(e.target.value)}
-                  className="w-full border border-[#DDD] bg-white py-3 pl-10 pr-4 text-sm outline-none focus:border-[#B5121B]"
+                  className="w-full border border-[#DDD] bg-white py-3 pl-10 pr-4 text-sm outline-none focus:border-brand-red"
                 />
               </div>
 
@@ -344,7 +349,7 @@ export default function Catalogue() {
                 <select
                   value={sort}
                   onChange={(e) => setSort(e.target.value)}
-                  className="appearance-none border border-[#DDD] bg-white py-3 pl-4 pr-10 text-sm outline-none focus:border-[#B5121B]">
+                  className="appearance-none border border-[#DDD] bg-white py-3 pl-4 pr-10 text-sm outline-none focus:border-brand-red">
                   <option value="default">Default Order</option>
                   <option value="name-asc">Name: A–Z</option>
                   <option value="name-desc">Name: Z–A</option>
@@ -370,7 +375,7 @@ export default function Catalogue() {
 
                   <button
                     onClick={() => selectCategory("all")}
-                    className="text-xs text-[#B5121B] hover:underline">
+                    className="text-xs text-brand-red hover:underline">
                     Clear
                   </button>
                 </div>
@@ -389,8 +394,8 @@ export default function Catalogue() {
                         onClick={() => selectCategory(item.value)}
                         className={`flex items-center justify-between gap-3 border-b border-[#EEE] py-4 text-left text-[13px] transition-colors ${
                           category === item.value
-                            ? "font-semibold text-[#B5121B]"
-                            : "text-[#666] hover:text-[#B5121B]"
+                            ? "font-semibold text-brand-red"
+                            : "text-[#666] hover:text-brand-red"
                         }`}>
                         <span>{item.label}</span>
                         <span className="text-xs font-normal text-[#AAA]">
@@ -411,7 +416,7 @@ export default function Catalogue() {
 
                   <a
                     href="/#contact"
-                    className="mt-5 inline-flex items-center gap-2 text-xs font-semibold text-[#B5121B]">
+                    className="mt-5 inline-flex items-center gap-2 text-xs font-semibold text-brand-red">
                     Contact Us <ArrowUpRight size={15} />
                   </a>
                 </div>
@@ -441,7 +446,7 @@ export default function Catalogue() {
 
                       <button
                         onClick={() => setVisibleCount((v) => v + 16)}
-                        className="border border-[#B5121B] px-9 py-3 text-sm font-semibold text-[#B5121B] transition-colors hover:bg-[#B5121B] hover:text-white">
+                        className="border border-brand-red px-9 py-3 text-sm font-semibold text-brand-red transition-colors hover:bg-brand-red hover:text-white">
                         Load More Products
                       </button>
                     </div>
@@ -464,7 +469,7 @@ export default function Catalogue() {
                       setCategory("all");
                       setSearch("");
                     }}
-                    className="mt-6 text-sm font-semibold text-[#B5121B] hover:underline">
+                    className="mt-6 text-sm font-semibold text-brand-red hover:underline">
                     Clear Filters
                   </button>
                 </div>

@@ -1,632 +1,842 @@
 [
   {
     "id": "gtc-02-01",
-    "name": "Catalogue item 2-1",
-    "category": "1\u20132 ml Testers",
+    "name": "1/2ML Tester",
+    "category": "1/2 ml Testers",
     "sourcePage": 2,
-    "image": "/products/page-02-item-01.webp"
+    "image": "images/about.jpeg"
   },
   {
     "id": "gtc-03-01",
-    "name": "Catalogue item 3-1",
-    "category": "5\u201315 ml Bottles",
+    "name": "15ML Wim",
+    "category": "5/15 ml Bottles",
     "sourcePage": 3,
-    "image": "/products/page-03-item-01.webp"
+    "image": "images/15ml-Wim.jpeg"
   },
   {
     "id": "gtc-03-02",
-    "name": "Catalogue item 3-2",
-    "category": "5\u201315 ml Bottles",
+    "name": "Spray Bottles",
+    "category": "5/15 ml Bottles",
     "sourcePage": 3,
-    "image": "/products/page-03-item-02.webp"
+    "image": "images/collections/mini.png"
   },
   {
     "id": "gtc-04-01",
-    "name": "Catalogue item 4-1",
-    "category": "20\u201330 ml Bottles",
+    "name": "VIP",
+    "category": "20/30 ml Bottles",
+    "capacity":["20ML"],
     "sourcePage": 4,
-    "image": "/products/page-04-item-01.webp"
+    "image": "/images/20-30ml-transparent.png"
   },
   {
     "id": "gtc-04-02",
-    "name": "Catalogue item 4-2",
-    "category": "20\u201330 ml Bottles",
+    "name": "Saab Coated",
+    "category": "20/30 ml Bottles",
+    "capacity": [
+      "20ML"
+    ],
     "sourcePage": 4,
-    "image": "/products/page-04-item-02.webp"
+    "image": "/images/20-30ml-orange.png"
   },
   {
     "id": "gtc-04-03",
-    "name": "Catalogue item 4-3",
-    "category": "20\u201330 ml Bottles",
+    "name": "Saab Coated",
+    "category": "20/30 ml Bottles",
+    "capacity": [
+      "20ML"
+    ],
     "sourcePage": 4,
-    "image": "/products/page-04-item-03.webp"
+    "image": "/images/20-30ml-blue.png"
   },
   {
     "id": "gtc-05-01",
-    "name": "Catalogue item 5-1",
-    "category": "20\u201330 ml Bottles",
+    "name": "Saab Coated",
+    "category": "20/30 ml Bottles",
     "sourcePage": 5,
-    "image": "/products/page-05-item-01.webp"
+    "image": "/images/20-30ml-brown.png"
   },
   {
     "id": "gtc-05-02",
-    "name": "Catalogue item 5-2",
-    "category": "20\u201330 ml Bottles",
+    "name": "Saab Coated",
+    "category": "20/30 ml Bottles",
     "sourcePage": 5,
-    "image": "/products/page-05-item-02.webp"
+    "image": "/images/page-05-item-02.webp"
   },
   {
     "id": "gtc-05-03",
-    "name": "Catalogue item 5-3",
-    "category": "20\u201330 ml Bottles",
+    "name": "Saab Coated",
+    "category": "20/30 ml Bottles",
     "sourcePage": 5,
-    "image": "/products/page-05-item-03.webp"
+    "image": "/images/20-30ml-green.png"
   },
   {
     "id": "gtc-06-01",
-    "name": "Catalogue item 6-1",
-    "category": "20\u201330 ml Bottles",
+    "name": "Saab Coated",
+    "category": "20/30 ml Bottles",
     "sourcePage": 6,
-    "image": "/products/page-06-item-01.webp"
+    "image": "/images/20-30ml-cyan.png"
   },
   {
     "id": "gtc-06-02",
-    "name": "Catalogue item 6-2",
-    "category": "20\u201330 ml Bottles",
+    "name": "Saab",
+    "category": "20/30 ml Bottles",
+    "capacity": [
+      "20ML"
+    ],
     "sourcePage": 6,
-    "image": "/products/page-06-item-02.webp"
+    "image": "/images/20-30ml-saab-transparent.png"
   },
   {
     "id": "gtc-06-03",
-    "name": "Catalogue item 6-3",
-    "category": "20\u201330 ml Bottles",
+    "name": "Impression",
+    "category": "20/30 ml Bottles",
+    "capacity": [
+      "30ML"
+    ],
     "sourcePage": 6,
-    "image": "/products/page-06-item-03.webp"
+    "image": "/images/20-30ml-impression.png"
   },
   {
     "id": "gtc-07-01",
-    "name": "Catalogue item 7-1",
-    "category": "20\u201330 ml Bottles",
+    "name": "Firdose",
+    "category": "30/60 ml Bottles",
+    "capacity": [
+      "30ML",
+      "60ML"
+    ],
     "sourcePage": 7,
-    "image": "/products/page-07-item-01.webp"
+    "image": "/images/firdose.png"
   },
   {
     "id": "gtc-07-02",
-    "name": "Catalogue item 7-2",
-    "category": "20\u201330 ml Bottles",
+    "name": "Wild Passion",
+    "category": "20/30 ml Bottles",
+    "capacity": [
+      "30ML"
+    ],
     "sourcePage": 7,
-    "image": "/products/page-07-item-02.webp"
+    "image": "/images/page-07-item-02.webp"
   },
   {
     "id": "gtc-07-03",
-    "name": "Catalogue item 7-3",
-    "category": "20\u201330 ml Bottles",
+    "name": "C213(Screwneck)",
+    "category": "20/30 ml Bottles",
+    "capacity": [
+      "30ML",
+      "60ML",
+      "100ML"
+    ],
     "sourcePage": 7,
-    "image": "/products/page-07-item-03.webp"
+    "image": "/images/page-07-item-03.webp"
   },
   {
     "id": "gtc-08-01",
     "name": "Catalogue item 8-1",
-    "category": "20\u201330 ml Bottles",
+    "category": "20/30 ml Bottles",
+    "capacity": [
+      "30ML"
+    ],
     "sourcePage": 8,
-    "image": "/products/page-08-item-01.webp"
+    "image": "/images/page-08-item-01.webp"
   },
   {
     "id": "gtc-08-02",
     "name": "Catalogue item 8-2",
-    "category": "20\u201330 ml Bottles",
+    "category": "20/30 ml Bottles",
+    "capacity": [
+      "30ML"
+    ],
     "sourcePage": 8,
-    "image": "/products/page-08-item-02.webp"
+    "image": "/images/page-08-item-02.webp"
   },
   {
     "id": "gtc-08-03",
     "name": "Catalogue item 8-3",
-    "category": "20\u201330 ml Bottles",
+    "category": "20/30 ml Bottles",
+    "capacity": [
+      "30ML"
+    ],
     "sourcePage": 8,
-    "image": "/products/page-08-item-03.webp"
+    "image": "/images/page-08-item-03.webp"
   },
   {
     "id": "gtc-09-01",
-    "name": "Catalogue item 9-1",
-    "category": "20\u201330 ml Bottles",
+    "name": "PS41",
+    "category": "20/30 ml Bottles",
+    "capacity": [
+      "30ML"
+    ],
     "sourcePage": 9,
-    "image": "/products/page-09-item-01.webp"
+    "image": "/images/page-09-item-01.webp"
   },
   {
     "id": "gtc-09-02",
-    "name": "Catalogue item 9-2",
-    "category": "20\u201330 ml Bottles",
+    "name": "Varun",
+    "category": "20/30 ml Bottles",
+    "capacity": [
+      "30ML"
+    ],
     "sourcePage": 9,
-    "image": "/products/page-09-item-02.webp"
+    "image": "/images/page-09-item-02.webp"
   },
   {
     "id": "gtc-09-03",
-    "name": "Catalogue item 9-3",
-    "category": "20\u201330 ml Bottles",
+    "name": "Jaco",
+    "category": "20/30 ml Bottles",
+    "capacity": [
+      "30ML"
+    ],
     "sourcePage": 9,
-    "image": "/products/page-09-item-03.webp"
+    "image": "/images/page-09-item-03.webp"
   },
   {
     "id": "gtc-10-01",
-    "name": "Catalogue item 10-1",
-    "category": "20\u201330 ml Bottles",
+    "name": "Amore",
+    "category": "20/30 ml Bottles",
+    "capacity": [
+      "30ML"
+    ],
     "sourcePage": 10,
-    "image": "/products/page-10-item-01.webp"
+    "image": "/images/page-10-item-01.webp"
   },
   {
     "id": "gtc-10-02",
     "name": "Catalogue item 10-2",
-    "category": "20\u201330 ml Bottles",
+    "category": "20/30 ml Bottles",
+    "capacity": [
+      "30ML"
+    ],
     "sourcePage": 10,
-    "image": "/products/page-10-item-02.webp"
+    "image": "/images/page-10-item-02.webp"
   },
   {
     "id": "gtc-10-03",
     "name": "Catalogue item 10-3",
-    "category": "20\u201330 ml Bottles",
+    "category": "20/30 ml Bottles",
+    "capacity": [
+      "30ML"
+    ],
     "sourcePage": 10,
-    "image": "/products/page-10-item-03.webp"
+    "image": "/images/page-10-item-03.webp"
   },
   {
     "id": "gtc-11-01",
     "name": "Catalogue item 11-1",
-    "category": "20\u201330 ml Bottles",
+    "category": "20/30 ml Bottles",
+    "capacity": [
+      "30ML"
+    ],
     "sourcePage": 11,
-    "image": "/products/page-11-item-01.webp"
+    "image": "/images/page-11-item-01.webp"
   },
   {
     "id": "gtc-11-02",
     "name": "Catalogue item 11-2",
-    "category": "20\u201330 ml Bottles",
+    "category": "20/30 ml Bottles",
+    "capacity": [
+      "30ML"
+    ],
     "sourcePage": 11,
-    "image": "/products/page-11-item-02.webp"
+    "image": "/images/page-11-item-02.webp"
   },
   {
     "id": "gtc-12-01",
     "name": "Catalogue item 12-1",
-    "category": "20\u201330 ml Bottles",
+    "category": "20/30 ml Bottles",
+    "capacity": [
+      "30ML"
+    ],
     "sourcePage": 12,
-    "image": "/products/page-12-item-01.webp"
+    "image": "/images/page-12-item-01.webp"
   },
   {
     "id": "gtc-12-02",
     "name": "Catalogue item 12-2",
-    "category": "20\u201330 ml Bottles",
+    "category": "20/30 ml Bottles",
+    "capacity": [
+      "30ML"
+    ],
     "sourcePage": 12,
-    "image": "/products/page-12-item-02.webp"
+    "image": "/images/page-12-item-02.webp"
   },
   {
     "id": "gtc-12-03",
     "name": "Catalogue item 12-3",
-    "category": "20\u201330 ml Bottles",
+    "category": "20/30 ml Bottles",
+    "capacity": [
+      "30ML"
+    ],
     "sourcePage": 12,
-    "image": "/products/page-12-item-03.webp"
+    "image": "/images/page-12-item-03.webp"
   },
   {
     "id": "gtc-13-01",
     "name": "Catalogue item 13-1",
-    "category": "20\u201330 ml Bottles",
+    "category": "20/30 ml Bottles",
+    "capacity": [
+      "30ML",
+      "50ML",
+      "100ML"
+    ],
     "sourcePage": 13,
-    "image": "/products/page-13-item-01.webp"
+    "image": "/images/page-13-item-01.webp"
   },
   {
     "id": "gtc-13-02",
     "name": "Catalogue item 13-2",
-    "category": "20\u201330 ml Bottles",
+    "category": "20/30 ml Bottles",
+    "capacity": [
+      "30ML",
+      "50ML",
+      "100ML"
+    ],
     "sourcePage": 13,
-    "image": "/products/page-13-item-02.webp"
+    "image": "/images/page-13-item-02.webp"
   },
   {
     "id": "gtc-13-03",
     "name": "Catalogue item 13-3",
-    "category": "20\u201330 ml Bottles",
+    "category": "20/30 ml Bottles",
+    "capacity": [
+      "30ML"
+    ],
     "sourcePage": 13,
-    "image": "/products/page-13-item-03.webp"
+    "image": "/images/page-13-item-03.webp"
   },
   {
     "id": "gtc-14-01",
     "name": "Catalogue item 14-1",
-    "category": "20\u201330 ml Bottles",
+    "category": "20/30 ml Bottles",
+    "capacity": [
+      "30ML"
+    ],
     "sourcePage": 14,
-    "image": "/products/page-14-item-01.webp"
+    "image": "/images/page-14-item-01.webp"
   },
   {
     "id": "gtc-14-02",
     "name": "Catalogue item 14-2",
-    "category": "20\u201330 ml Bottles",
+    "category": "20/30 ml Bottles",
+    "capacity": [
+      "30ML"
+    ],
     "sourcePage": 14,
-    "image": "/products/page-14-item-02.webp"
+    "image": "/images/page-14-item-02.webp"
   },
   {
     "id": "gtc-14-03",
     "name": "Catalogue item 14-3",
-    "category": "20\u201330 ml Bottles",
+    "category": "20/30 ml Bottles",
+    "capacity": [
+      "30ML"
+    ],
     "sourcePage": 14,
-    "image": "/products/page-14-item-03.webp"
+    "image": "/images/page-14-item-03.webp"
   },
   {
     "id": "gtc-15-01",
     "name": "Catalogue item 15-1",
-    "category": "20\u201330 ml Bottles",
+    "category": "20/30 ml Bottles",
+    "capacity": [
+      "30ML"
+    ],
     "sourcePage": 15,
-    "image": "/products/page-15-item-01.webp"
+    "image": "/images/page-15-item-01.webp"
   },
   {
     "id": "gtc-16-01",
     "name": "Catalogue item 16-1",
-    "category": "50\u201360 ml Bottles",
+    "category": "50/60 ml Bottles",
+    "capacity": [
+      "50ML"
+    ],
     "sourcePage": 16,
-    "image": "/products/page-16-item-01.webp"
+    "image": "/images/page-16-item-01.webp"
   },
   {
     "id": "gtc-16-02",
     "name": "Catalogue item 16-2",
-    "category": "50\u201360 ml Bottles",
+    "category": "50/60 ml Bottles",
+    "capacity": [
+      "50ML"
+    ],
     "sourcePage": 16,
-    "image": "/products/page-16-item-02.webp"
+    "image": "/images/page-16-item-02.webp"
   },
   {
     "id": "gtc-16-03",
     "name": "Catalogue item 16-3",
-    "category": "50\u201360 ml Bottles",
+    "category": "50/60 ml Bottles",
+    "capacity": [
+      "50ML"
+    ],
     "sourcePage": 16,
-    "image": "/products/page-16-item-03.webp"
+    "image": "/images/page-16-item-03.webp"
   },
   {
     "id": "gtc-17-01",
     "name": "Catalogue item 17-1",
-    "category": "50\u201360 ml Bottles",
+    "category": "50/60 ml Bottles",
+    "capacity": [
+      "50ML"
+    ],
     "sourcePage": 17,
-    "image": "/products/page-17-item-01.webp"
+    "image": "/images/page-17-item-01.webp"
   },
   {
     "id": "gtc-17-02",
     "name": "Catalogue item 17-2",
-    "category": "50\u201360 ml Bottles",
+    "category": "50/60 ml Bottles",
+    "capacity": [
+      "50ML"
+    ],
     "sourcePage": 17,
-    "image": "/products/page-17-item-02.webp"
+    "image": "/images/page-17-item-02.webp"
   },
   {
     "id": "gtc-17-03",
     "name": "Catalogue item 17-3",
-    "category": "50\u201360 ml Bottles",
+    "category": "50/60 ml Bottles",
+    "capacity": [
+      "50ML"
+    ],
     "sourcePage": 17,
-    "image": "/products/page-17-item-03.webp"
+    "image": "/images/page-17-item-03.webp"
   },
   {
     "id": "gtc-18-01",
     "name": "Catalogue item 18-1",
-    "category": "50\u201360 ml Bottles",
+    "category": "50/60 ml Bottles",
+    "capacity": [
+      "50ML"
+    ],
     "sourcePage": 18,
-    "image": "/products/page-18-item-01.webp"
+    "image": "/images/page-18-item-01.webp"
   },
   {
     "id": "gtc-18-02",
     "name": "Catalogue item 18-2",
-    "category": "50\u201360 ml Bottles",
+    "category": "50/60 ml Bottles",
+    "capacity": [
+      "50ML"
+    ],
     "sourcePage": 18,
-    "image": "/products/page-18-item-02.webp"
+    "image": "/images/page-18-item-02.webp"
   },
   {
     "id": "gtc-18-03",
     "name": "Catalogue item 18-3",
-    "category": "50\u201360 ml Bottles",
+    "category": "50/60 ml Bottles",
+    "capacity": [
+      "50ML"
+    ],
     "sourcePage": 18,
-    "image": "/products/page-18-item-03.webp"
+    "image": "/images/page-18-item-03.webp"
   },
   {
     "id": "gtc-19-01",
     "name": "Catalogue item 19-1",
-    "category": "50\u201360 ml Bottles",
+    "category": "50/60 ml Bottles",
+    "capacity": [
+      "30ML",
+      "50ML",
+      "100ML"
+    ],
     "sourcePage": 19,
-    "image": "/products/page-19-item-01.webp"
+    "image": "/images/page-19-item-01.webp"
   },
   {
     "id": "gtc-19-02",
     "name": "Catalogue item 19-2",
-    "category": "50\u201360 ml Bottles",
+    "category": "50/60 ml Bottles",
+    "capacity": [
+      "30ML",
+      "50ML",
+      "100ML"
+    ],
     "sourcePage": 19,
-    "image": "/products/page-19-item-02.webp"
+    "image": "/images/page-19-item-02.webp"
   },
   {
     "id": "gtc-19-03",
     "name": "Catalogue item 19-3",
-    "category": "50\u201360 ml Bottles",
+    "category": "50/60 ml Bottles",
+    "capacity": [
+      "50ML"
+    ],
     "sourcePage": 19,
-    "image": "/products/page-19-item-03.webp"
+    "image": "/images/page-19-item-03.webp"
   },
   {
     "id": "gtc-20-01",
     "name": "Catalogue item 20-1",
-    "category": "50\u201360 ml Bottles",
+    "category": "50/60 ml Bottles",
+    "capacity": [
+      "60ML"
+    ],
     "sourcePage": 20,
-    "image": "/products/page-20-item-01.webp"
+    "image": "/images/page-20-item-01.webp"
   },
   {
     "id": "gtc-20-02",
     "name": "Catalogue item 20-2",
-    "category": "50\u201360 ml Bottles",
+    "category": "50/60 ml Bottles",
+    "capacity": [
+      "60ML"
+    ],
     "sourcePage": 20,
-    "image": "/products/page-20-item-02.webp"
+    "image": "/images/page-20-item-02.webp"
   },
   {
     "id": "gtc-20-03",
     "name": "Catalogue item 20-3",
-    "category": "50\u201360 ml Bottles",
+    "category": "50/60 ml Bottles",
+    "capacity": [
+      "60ML"
+    ],
     "sourcePage": 20,
-    "image": "/products/page-20-item-03.webp"
+    "image": "/images/page-20-item-03.webp"
   },
   {
     "id": "gtc-21-01",
     "name": "Catalogue item 21-1",
-    "category": "50\u201360 ml Bottles",
+    "category": "30/60 ml Bottles",
+    "capacity": [
+      "30ML",
+      "60ML"
+    ],
     "sourcePage": 21,
-    "image": "/products/page-21-item-01.webp"
+    "image": "/images/page-21-item-01.webp"
   },
   {
     "id": "gtc-21-02",
     "name": "Catalogue item 21-2",
-    "category": "50\u201360 ml Bottles",
+    "category": "30/60/100 ml Bottles",
+    "capacity": [
+      "30ML",
+      "60ML",
+      "100ML"
+    ],
     "sourcePage": 21,
-    "image": "/products/page-21-item-02.webp"
+    "image": "/images/page-21-item-02.webp"
   },
   {
     "id": "gtc-21-03",
     "name": "Catalogue item 21-3",
-    "category": "50\u201360 ml Bottles",
+    "category": "30/60/100 ml Bottles",
+    "capacity": [
+      "30ML",
+      "60ML",
+      "100ML"
+    ],
     "sourcePage": 21,
-    "image": "/products/page-21-item-03.webp"
+    "image": "/images/page-21-item-03.webp"
   },
   {
     "id": "gtc-22-01",
     "name": "Catalogue item 22-1",
-    "category": "50\u201360 ml Bottles",
+    "category": "60 ml Bottles",
+    "capacity": [
+      "60ML"
+    ],
     "sourcePage": 22,
-    "image": "/products/page-22-item-01.webp"
+    "image": "/images/page-22-item-01.webp"
   },
   {
     "id": "gtc-23-01",
     "name": "Catalogue item 23-1",
     "category": "100 ml Bottles",
+    "capacity": [
+      "100ML"
+    ],
     "sourcePage": 23,
-    "image": "/products/page-23-item-01.webp"
+    "image": "/images/page-23-item-01.webp"
   },
   {
     "id": "gtc-23-02",
     "name": "Catalogue item 23-2",
     "category": "100 ml Bottles",
+    "capacity": [
+      "100ML"
+    ],
     "sourcePage": 23,
-    "image": "/products/page-23-item-02.webp"
+    "image": "/images/page-23-item-02.webp"
   },
   {
     "id": "gtc-23-03",
     "name": "Catalogue item 23-3",
     "category": "100 ml Bottles",
+    "capacity": [
+      "100ML"
+    ],
     "sourcePage": 23,
-    "image": "/products/page-23-item-03.webp"
+    "image": "/images/page-23-item-03.webp"
   },
   {
     "id": "gtc-24-01",
     "name": "Catalogue item 24-1",
     "category": "100 ml Bottles",
+    "capacity": [
+      "100ML"
+    ],
     "sourcePage": 24,
-    "image": "/products/page-24-item-01.webp"
+    "image": "/images/page-24-item-01.webp"
   },
   {
     "id": "gtc-24-02",
     "name": "Catalogue item 24-2",
     "category": "100 ml Bottles",
+    "capacity": [
+      "100ML"
+    ],
     "sourcePage": 24,
-    "image": "/products/page-24-item-02.webp"
+    "image": "/images/page-24-item-02.webp"
   },
   {
     "id": "gtc-24-03",
     "name": "Catalogue item 24-3",
     "category": "100 ml Bottles",
+    "capacity": [
+      "100ML"
+    ],
     "sourcePage": 24,
-    "image": "/products/page-24-item-03.webp"
+    "image": "/images/page-24-item-03.webp"
   },
   {
     "id": "gtc-25-01",
     "name": "Catalogue item 25-1",
     "category": "100 ml Bottles",
+    "capacity": [
+      "30ML",
+      "60ML",
+      "100ML"
+    ],
     "sourcePage": 25,
-    "image": "/products/page-25-item-01.webp"
+    "image": "/images/page-25-item-01.webp"
   },
   {
     "id": "gtc-25-02",
     "name": "Catalogue item 25-2",
     "category": "100 ml Bottles",
+    "capacity": [
+      "30ML",
+      "60ML",
+      "100ML"
+    ],
     "sourcePage": 25,
-    "image": "/products/page-25-item-02.webp"
+    "image": "/images/page-25-item-02.webp"
   },
   {
     "id": "gtc-25-03",
     "name": "Catalogue item 25-3",
     "category": "100 ml Bottles",
+    "capacity": [
+      "30ML",
+      "60ML",
+      "100ML"
+    ],
     "sourcePage": 25,
-    "image": "/products/page-25-item-03.webp"
+    "image": "/images/page-25-item-03.webp"
   },
   {
     "id": "gtc-26-01",
     "name": "Catalogue item 26-1",
     "category": "Room Fresheners",
+    "capacity": [
+      "135ML"
+    ],
     "sourcePage": 26,
-    "image": "/products/page-26-item-01.webp"
+    "image": "/images/page-26-item-01.webp"
   },
   {
     "id": "gtc-26-02",
     "name": "Catalogue item 26-2",
     "category": "Room Fresheners",
+    "capacity": [
+      "250ML"
+    ],
     "sourcePage": 26,
-    "image": "/products/page-26-item-02.webp"
+    "image": "/images/page-26-item-02.webp"
   },
   {
     "id": "gtc-27-01",
     "name": "Catalogue item 27-1",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 27,
-    "image": "/products/page-27-item-01.webp"
+    "image": "/images/page-27-item-01.webp"
   },
   {
     "id": "gtc-27-02",
     "name": "Catalogue item 27-2",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 27,
-    "image": "/products/page-27-item-02.webp"
+    "image": "/images/page-27-item-02.webp"
   },
   {
     "id": "gtc-27-03",
     "name": "Catalogue item 27-3",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 27,
-    "image": "/products/page-27-item-03.webp"
+    "image": "/images/page-27-item-03.webp"
   },
   {
     "id": "gtc-28-01",
     "name": "Catalogue item 28-1",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 28,
-    "image": "/products/page-28-item-01.webp"
+    "image": "/images/page-28-item-01.webp"
   },
   {
     "id": "gtc-28-02",
     "name": "Catalogue item 28-2",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 28,
-    "image": "/products/page-28-item-02.webp"
+    "image": "/images/page-28-item-02.webp"
   },
   {
     "id": "gtc-28-03",
     "name": "Catalogue item 28-3",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 28,
-    "image": "/products/page-28-item-03.webp"
+    "image": "/images/page-28-item-03.webp"
   },
   {
     "id": "gtc-29-01",
     "name": "Catalogue item 29-1",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 29,
-    "image": "/products/page-29-item-01.webp"
+    "image": "/images/page-29-item-01.webp"
   },
   {
     "id": "gtc-29-02",
     "name": "Catalogue item 29-2",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 29,
-    "image": "/products/page-29-item-02.webp"
+    "image": "/images/page-29-item-02.webp"
   },
   {
     "id": "gtc-29-03",
     "name": "Catalogue item 29-3",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 29,
-    "image": "/products/page-29-item-03.webp"
+    "image": "/images/page-29-item-03.webp"
   },
   {
     "id": "gtc-30-01",
     "name": "Catalogue item 30-1",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 30,
-    "image": "/products/page-30-item-01.webp"
+    "image": "/images/page-30-item-01.webp"
   },
   {
     "id": "gtc-30-02",
     "name": "Catalogue item 30-2",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 30,
-    "image": "/products/page-30-item-02.webp"
+    "image": "/images/page-30-item-02.webp"
   },
   {
     "id": "gtc-30-03",
     "name": "Catalogue item 30-3",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 30,
-    "image": "/products/page-30-item-03.webp"
+    "image": "/images/page-30-item-03.webp"
   },
   {
     "id": "gtc-31-01",
     "name": "Catalogue item 31-1",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 31,
-    "image": "/products/page-31-item-01.webp"
+    "image": "/images/page-31-item-01.webp"
   },
   {
     "id": "gtc-31-02",
     "name": "Catalogue item 31-2",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 31,
-    "image": "/products/page-31-item-02.webp"
+    "image": "/images/page-31-item-02.webp"
   },
   {
     "id": "gtc-31-03",
     "name": "Catalogue item 31-3",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 31,
-    "image": "/products/page-31-item-03.webp"
+    "image": "/images/page-31-item-03.webp"
   },
   {
     "id": "gtc-32-01",
     "name": "Catalogue item 32-1",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 32,
-    "image": "/products/page-32-item-01.webp"
+    "image": "/images/page-32-item-01.webp"
   },
   {
     "id": "gtc-32-02",
     "name": "Catalogue item 32-2",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 32,
-    "image": "/products/page-32-item-02.webp"
+    "image": "/images/page-32-item-02.webp"
   },
   {
     "id": "gtc-32-03",
     "name": "Catalogue item 32-3",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 32,
-    "image": "/products/page-32-item-03.webp"
+    "image": "/images/page-32-item-03.webp"
   },
   {
     "id": "gtc-33-01",
     "name": "Catalogue item 33-1",
     "category": "Fancy Perfume Caps",
     "sourcePage": 33,
-    "image": "/products/page-33-item-01.webp"
+    "image": "/images/page-33-item-01.webp"
   },
   {
     "id": "gtc-33-02",
     "name": "Catalogue item 33-2",
     "category": "Fancy Perfume Caps",
     "sourcePage": 33,
-    "image": "/products/page-33-item-02.webp"
+    "image": "/images/page-33-item-02.webp"
   },
   {
     "id": "gtc-34-01",
     "name": "Catalogue item 34-1",
     "category": "PET Bottles",
+    "capacity": [
+      "10ML"
+    ],
     "sourcePage": 34,
-    "image": "/products/page-34-item-01.webp"
+    "image": "/images/page-34-item-01.webp"
   },
   {
     "id": "gtc-34-02",
     "name": "Catalogue item 34-2",
     "category": "PET Bottles",
+    "capacity": [
+      "100ML"
+    ],
     "sourcePage": 34,
-    "image": "/products/page-34-item-02.webp"
+    "image": "/images/page-34-item-02.webp"
   },
   {
     "id": "gtc-34-03",
     "name": "Catalogue item 34-3",
     "category": "PET Bottles",
+    "capacity": [
+      "30ML"
+    ],
     "sourcePage": 34,
-    "image": "/products/page-34-item-03.webp"
+    "image": "/images/page-34-item-03.webp"
   },
   {
     "id": "gtc-35-01",
     "name": "Catalogue item 35-1",
     "category": "PET Bottles",
+    "capacity": [
+      "50ML",
+      "100ML"
+    ],
     "sourcePage": 35,
-    "image": "/products/page-35-item-01.webp"
+    "image": "/images/page-35-item-01.webp"
   }
 ]

@@ -6,7 +6,7 @@ const Navbar = () => {
 
   return (
     <header className="absolute inset-x-0 top-0 z-50 border-b border-white/25 text-white">
-      <div className="mx-auto flex h-20 max-w-[1600px] items-center justify-between px-6 md:px-12">
+      <div className="flex h-20 max-w-[1600px] items-center justify-between px-6 md:px-4">
         <a href="#" className="text-2xl font-black tracking-[-0.01em]">
           Gujarat Printing and Packaging
         </a>
@@ -25,11 +25,6 @@ const Navbar = () => {
             Contact
           </a>
         </nav>
-
-        <a
-          href="#contact"
-          className="hidden items-center gap-3 text-xs font-semibold uppercase tracking-widest md:flex">
-        </a>
 
         <button
           onClick={() => setOpen(!open)}
