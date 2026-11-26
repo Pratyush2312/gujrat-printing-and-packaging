@@ -51,14 +51,14 @@ const Collections = () => {
   const navigate = useNavigate();
   return (
     <section id="collections" className="bg-white px-6 py-20 md:px-12 md:py-28">
-      <div className="mx-auto max-w-[1500px]">
-        <div className="reveal mb-12 flex flex-col justify-between gap-6 md:flex-row md:items-end">
+      <div className="flex flex-col gap-10 max-w-[1500px]">
+        <div className="reveal flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div>
             <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#B5121B]">
               02 / Our Collections
             </span>
 
-            <h2 className="mt-5 text-4xl font-semibold tracking-[-0.05em] text-[#191919] md:text-5xl">
+            <h2 className="text-4xl font-semibold tracking-[-0.05em] text-[#191919] md:text-5xl">
               Explore Our Range
             </h2>
           </div>
@@ -68,7 +68,6 @@ const Collections = () => {
             accessories available for wholesale enquiries.
           </p>
         </div>
-
         <div className="grid grid-cols-1 gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
           {collections.map((item) => (
             <a
@@ -88,17 +87,17 @@ const Collections = () => {
                 </div>
               </div>
 
-              <div className="mt-5 flex items-start justify-between border-t border-[#E5E5E5] pt-5">
-                <div>
+              <div className="flex items-start justify-between border-t border-[#E5E5E5] pt-5">
+                <div className="flex flex-col gap-2">
                   <span className="text-[11px] font-medium text-[#B5121B]">
                     {item.number}
                   </span>
 
-                  <h3 className="mt-2 text-xl font-semibold tracking-[-0.035em] text-[#191919] md:text-2xl">
+                  <h3 className="text-xl font-semibold tracking-[-0.035em] text-[#191919] md:text-2xl">
                     {item.name}
                   </h3>
 
-                  <p className="mt-2 max-w-xs text-sm leading-6 text-[#777]">
+                  <p className="max-w-xs text-sm leading-6 text-[#777]">
                     {item.description}
                   </p>
                 </div>
@@ -112,7 +111,7 @@ const Collections = () => {
             </a>
           ))}
         </div>
-        <div className="mt-16 flex justify-center">
+        <div className="flex justify-center">
           <PositionAwareButton
             fillColor="#B5121B"
             textColor="#B5121B"
