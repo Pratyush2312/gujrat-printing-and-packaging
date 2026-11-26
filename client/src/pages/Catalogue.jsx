@@ -8,7 +8,7 @@ import {
   Package,
 } from "lucide-react";
 import productsData from "../data/products.json";
-
+import { PositionAwareButton } from 'tatva-ui';
 
 const categories = [
   { label: "All Products", value: "all" },
@@ -27,15 +27,15 @@ const categories = [
 const getCategory = (value = "") => {
   const text = String(value).toLowerCase();
 
-  if (text.includes("tester") || text.includes("1/2")) return "1-2ml";
+  if (text.includes("1/2")) return "1-2ml";
 
-  if (text.includes("5-15") || text.includes("5–15")) return "5-15ml";
+  if (text.includes("5/15")) return "5-15ml";
 
-  if (text.includes("20-30") || text.includes("20–30")) return "20-30ml";
+  if (text.includes("20/30")) return "20-30ml";
 
-  if (text.includes("50ml-60") || text.includes("50-60")) return "50-60ml";
+  if ( text.includes("50/60")) return "50-60ml";
 
-  if (text.includes("100ml")) return "100ml";
+  if (text.includes("100 ml")) return "100ml";
 
   if (text.includes("room")) return "room";
 
@@ -223,15 +223,21 @@ function ProductModal({ product, onClose }) {
             Contact us for wholesale pricing, availability, and further product
             information.
           </p>
-
-          <a
-            href={`https://wa.me/${phone}?text=${message}`}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-8 flex items-center justify-between bg-brand-red px-6 py-4 text-sm font-semibold text-white transition-colors hover:bg-[#951018]">
-            Enquire on WhatsApp
-            <ArrowUpRight size={18} />
-          </a>
+          <PositionAwareButton
+            fillColor="#B5121B"
+            textColor="#B5121B"
+            hoverTextColor="#ffffff"
+            duration={400}
+            className="position-button-whatsapp">
+            <a
+              href={`https://wa.me/${phone}?text=${message}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex gap-2">
+              Enquire on WhatsApp
+              <ArrowUpRight size={18} />
+            </a>
+          </PositionAwareButton>
         </div>
       </div>
     </div>
@@ -443,12 +449,23 @@ export default function Catalogue() {
                         Showing {displayedProducts.length} of{" "}
                         {filteredProducts.length} products
                       </p>
-
-                      <button
+                      <PositionAwareButton
+                        fillColor="#B5121B"
+                        textColor="#B5121B"
+                        hoverTextColor="#ffffff"
+                        duration={400}
+                        className="position-button">
+                        <button
+                          onClick={() => setVisibleCount(v=>v+16)}
+                          className="inline-flex items-center gap-3 text-sm">
+                          Load More Products
+                        </button>
+                      </PositionAwareButton>
+                      {/* <button
                         onClick={() => setVisibleCount((v) => v + 16)}
                         className="border border-brand-red px-9 py-3 text-sm font-semibold text-brand-red transition-colors hover:bg-brand-red hover:text-white">
                         Load More Products
-                      </button>
+                      </button> */}
                     </div>
                   )}
                 </>

@@ -52,6 +52,9 @@
     "id": "gtc-05-01",
     "name": "Saab Coated",
     "category": "20/30 ml Bottles",
+    "capacity": [
+      "20ML"
+    ],
     "sourcePage": 5,
     "image": "/images/20-30ml-brown.png"
   },
@@ -59,13 +62,19 @@
     "id": "gtc-05-02",
     "name": "Saab Coated",
     "category": "20/30 ml Bottles",
+    "capacity": [
+      "20ML"
+    ],
     "sourcePage": 5,
-    "image": "/images/page-05-item-02.webp"
+    "image": "/images/20-30ml-saffron.png"
   },
   {
     "id": "gtc-05-03",
     "name": "Saab Coated",
     "category": "20/30 ml Bottles",
+    "capacity": [
+      "20ML"
+    ],
     "sourcePage": 5,
     "image": "/images/20-30ml-green.png"
   },
@@ -73,6 +82,9 @@
     "id": "gtc-06-01",
     "name": "Saab Coated",
     "category": "20/30 ml Bottles",
+    "capacity": [
+      "20ML"
+    ],
     "sourcePage": 6,
     "image": "/images/20-30ml-cyan.png"
   },
@@ -99,7 +111,7 @@
   {
     "id": "gtc-07-01",
     "name": "Firdose",
-    "category": "30/60 ml Bottles",
+    "category": "20/30 ml Bottles",
     "capacity": [
       "30ML",
       "60ML"
@@ -115,7 +127,7 @@
       "30ML"
     ],
     "sourcePage": 7,
-    "image": "/images/page-07-item-02.webp"
+    "image": "/images/wild-passion.png"
   },
   {
     "id": "gtc-07-03",
@@ -127,11 +139,11 @@
       "100ML"
     ],
     "sourcePage": 7,
-    "image": "/images/page-07-item-03.webp"
+    "image": "/images/screw-neck.png"
   },
   {
     "id": "gtc-08-01",
-    "name": "Catalogue item 8-1",
+    "name": "Lady Diana",
     "category": "20/30 ml Bottles",
     "capacity": [
       "30ML"
@@ -141,7 +153,7 @@
   },
   {
     "id": "gtc-08-02",
-    "name": "Catalogue item 8-2",
+    "name": "Orbella",
     "category": "20/30 ml Bottles",
     "capacity": [
       "30ML"
@@ -151,7 +163,7 @@
   },
   {
     "id": "gtc-08-03",
-    "name": "Catalogue item 8-3",
+    "name": "Ciril",
     "category": "20/30 ml Bottles",
     "capacity": [
       "30ML"
@@ -201,7 +213,7 @@
   },
   {
     "id": "gtc-10-02",
-    "name": "Catalogue item 10-2",
+    "name": "Victor",
     "category": "20/30 ml Bottles",
     "capacity": [
       "30ML"
@@ -211,7 +223,7 @@
   },
   {
     "id": "gtc-10-03",
-    "name": "Catalogue item 10-3",
+    "name": "Cube",
     "category": "20/30 ml Bottles",
     "capacity": [
       "30ML"
@@ -221,7 +233,7 @@
   },
   {
     "id": "gtc-11-01",
-    "name": "Catalogue item 11-1",
+    "name": "Xoxo",
     "category": "20/30 ml Bottles",
     "capacity": [
       "30ML"
@@ -231,7 +243,7 @@
   },
   {
     "id": "gtc-11-02",
-    "name": "Catalogue item 11-2",
+    "name": "Toll",
     "category": "20/30 ml Bottles",
     "capacity": [
       "30ML"
@@ -241,7 +253,7 @@
   },
   {
     "id": "gtc-12-01",
-    "name": "Catalogue item 12-1",
+    "name": "Cube",
     "category": "20/30 ml Bottles",
     "capacity": [
       "30ML"
@@ -251,7 +263,7 @@
   },
   {
     "id": "gtc-12-02",
-    "name": "Catalogue item 12-2",
+    "name": "VIP",
     "category": "20/30 ml Bottles",
     "capacity": [
       "30ML"
@@ -261,7 +273,7 @@
   },
   {
     "id": "gtc-12-03",
-    "name": "Catalogue item 12-3",
+    "name": "Glorious",
     "category": "20/30 ml Bottles",
     "capacity": [
       "30ML"
@@ -271,7 +283,7 @@
   },
   {
     "id": "gtc-13-01",
-    "name": "Catalogue item 13-1",
+    "name": "C213",
     "category": "20/30 ml Bottles",
     "capacity": [
       "30ML",
@@ -283,7 +295,7 @@
   },
   {
     "id": "gtc-13-02",
-    "name": "Catalogue item 13-2",
+    "name": "Cinemax",
     "category": "20/30 ml Bottles",
     "capacity": [
       "30ML",
@@ -295,7 +307,7 @@
   },
   {
     "id": "gtc-13-03",
-    "name": "Catalogue item 13-3",
+    "name": "Tapper(F/F)",
     "category": "20/30 ml Bottles",
     "capacity": [
       "30ML"
@@ -305,7 +317,7 @@
   },
   {
     "id": "gtc-14-01",
-    "name": "Catalogue item 14-1",
+    "name": "Brut Coated(Blue)",
     "category": "20/30 ml Bottles",
     "capacity": [
       "30ML"
@@ -315,7 +327,7 @@
   },
   {
     "id": "gtc-14-02",
-    "name": "Catalogue item 14-2",
+    "name": "Brut Coated(Red)",
     "category": "20/30 ml Bottles",
     "capacity": [
       "30ML"
@@ -325,7 +337,7 @@
   },
   {
     "id": "gtc-14-03",
-    "name": "Catalogue item 14-3",
+    "name": "Brut Coated(Pink)",
     "category": "20/30 ml Bottles",
     "capacity": [
       "30ML"
@@ -335,7 +347,7 @@
   },
   {
     "id": "gtc-15-01",
-    "name": "Catalogue item 15-1",
+    "name": "Wind",
     "category": "20/30 ml Bottles",
     "capacity": [
       "30ML"
@@ -345,7 +357,7 @@
   },
   {
     "id": "gtc-16-01",
-    "name": "Catalogue item 16-1",
+    "name": "Victor Coated(Green)",
     "category": "50/60 ml Bottles",
     "capacity": [
       "50ML"
@@ -355,7 +367,7 @@
   },
   {
     "id": "gtc-16-02",
-    "name": "Catalogue item 16-2",
+    "name": "Victor Coated(Pink)",
     "category": "50/60 ml Bottles",
     "capacity": [
       "50ML"
@@ -365,7 +377,7 @@
   },
   {
     "id": "gtc-16-03",
-    "name": "Catalogue item 16-3",
+    "name": "Victor Coated(Red)",
     "category": "50/60 ml Bottles",
     "capacity": [
       "50ML"
@@ -375,7 +387,7 @@
   },
   {
     "id": "gtc-17-01",
-    "name": "Catalogue item 17-1",
+    "name": "Victor Coated(Green)",
     "category": "50/60 ml Bottles",
     "capacity": [
       "50ML"
@@ -385,7 +397,7 @@
   },
   {
     "id": "gtc-17-02",
-    "name": "Catalogue item 17-2",
+    "name": "Victor Coated(Yellow)",
     "category": "50/60 ml Bottles",
     "capacity": [
       "50ML"
@@ -395,7 +407,7 @@
   },
   {
     "id": "gtc-17-03",
-    "name": "Catalogue item 17-3",
+    "name": "Perfume",
     "category": "50/60 ml Bottles",
     "capacity": [
       "50ML"
@@ -405,7 +417,7 @@
   },
   {
     "id": "gtc-18-01",
-    "name": "Catalogue item 18-1",
+    "name": "Tower",
     "category": "50/60 ml Bottles",
     "capacity": [
       "50ML"
@@ -415,7 +427,7 @@
   },
   {
     "id": "gtc-18-02",
-    "name": "Catalogue item 18-2",
+    "name": "New Chaplin",
     "category": "50/60 ml Bottles",
     "capacity": [
       "50ML"
@@ -425,7 +437,7 @@
   },
   {
     "id": "gtc-18-03",
-    "name": "Catalogue item 18-3",
+    "name": "Cube",
     "category": "50/60 ml Bottles",
     "capacity": [
       "50ML"
@@ -435,7 +447,7 @@
   },
   {
     "id": "gtc-19-01",
-    "name": "Catalogue item 19-1",
+    "name": "C213",
     "category": "50/60 ml Bottles",
     "capacity": [
       "30ML",
@@ -447,7 +459,7 @@
   },
   {
     "id": "gtc-19-02",
-    "name": "Catalogue item 19-2",
+    "name": "Cinemax",
     "category": "50/60 ml Bottles",
     "capacity": [
       "30ML",
@@ -459,7 +471,7 @@
   },
   {
     "id": "gtc-19-03",
-    "name": "Catalogue item 19-3",
+    "name": "Victor",
     "category": "50/60 ml Bottles",
     "capacity": [
       "50ML"
@@ -469,7 +481,7 @@
   },
   {
     "id": "gtc-20-01",
-    "name": "Catalogue item 20-1",
+    "name": "Secret",
     "category": "50/60 ml Bottles",
     "capacity": [
       "60ML"
@@ -479,7 +491,7 @@
   },
   {
     "id": "gtc-20-02",
-    "name": "Catalogue item 20-2",
+    "name": "Rabbit",
     "category": "50/60 ml Bottles",
     "capacity": [
       "60ML"
@@ -489,7 +501,7 @@
   },
   {
     "id": "gtc-20-03",
-    "name": "Catalogue item 20-3",
+    "name": "Craze",
     "category": "50/60 ml Bottles",
     "capacity": [
       "60ML"
@@ -499,8 +511,8 @@
   },
   {
     "id": "gtc-21-01",
-    "name": "Catalogue item 21-1",
-    "category": "30/60 ml Bottles",
+    "name": "Firdose",
+    "category": "50/60 ml Bottles",
     "capacity": [
       "30ML",
       "60ML"
@@ -510,8 +522,8 @@
   },
   {
     "id": "gtc-21-02",
-    "name": "Catalogue item 21-2",
-    "category": "30/60/100 ml Bottles",
+    "name": "NF 32",
+    "category": "50/60 ml Bottles",
     "capacity": [
       "30ML",
       "60ML",
@@ -522,8 +534,8 @@
   },
   {
     "id": "gtc-21-03",
-    "name": "Catalogue item 21-3",
-    "category": "30/60/100 ml Bottles",
+    "name": "C213",
+    "category": "50/60 ml Bottles",
     "capacity": [
       "30ML",
       "60ML",
@@ -534,8 +546,8 @@
   },
   {
     "id": "gtc-22-01",
-    "name": "Catalogue item 22-1",
-    "category": "60 ml Bottles",
+    "name": "Triangle",
+    "category": "50/60 ml Bottles",
     "capacity": [
       "60ML"
     ],
@@ -544,7 +556,7 @@
   },
   {
     "id": "gtc-23-01",
-    "name": "Catalogue item 23-1",
+    "name": "Ag Cola",
     "category": "100 ml Bottles",
     "capacity": [
       "100ML"
@@ -554,7 +566,7 @@
   },
   {
     "id": "gtc-23-02",
-    "name": "Catalogue item 23-2",
+    "name": "NF32 Frosted",
     "category": "100 ml Bottles",
     "capacity": [
       "100ML"
@@ -564,7 +576,7 @@
   },
   {
     "id": "gtc-23-03",
-    "name": "Catalogue item 23-3",
+    "name": "Warsaw",
     "category": "100 ml Bottles",
     "capacity": [
       "100ML"
@@ -574,7 +586,7 @@
   },
   {
     "id": "gtc-24-01",
-    "name": "Catalogue item 24-1",
+    "name": "Culture",
     "category": "100 ml Bottles",
     "capacity": [
       "100ML"
@@ -584,7 +596,7 @@
   },
   {
     "id": "gtc-24-02",
-    "name": "Catalogue item 24-2",
+    "name": "Window",
     "category": "100 ml Bottles",
     "capacity": [
       "100ML"
@@ -594,7 +606,7 @@
   },
   {
     "id": "gtc-24-03",
-    "name": "Catalogue item 24-3",
+    "name": "Champ",
     "category": "100 ml Bottles",
     "capacity": [
       "100ML"
@@ -604,7 +616,7 @@
   },
   {
     "id": "gtc-25-01",
-    "name": "Catalogue item 25-1",
+    "name": "C213(Screwneck)",
     "category": "100 ml Bottles",
     "capacity": [
       "30ML",
@@ -616,7 +628,7 @@
   },
   {
     "id": "gtc-25-02",
-    "name": "Catalogue item 25-2",
+    "name": "NF 32",
     "category": "100 ml Bottles",
     "capacity": [
       "30ML",
@@ -628,7 +640,7 @@
   },
   {
     "id": "gtc-25-03",
-    "name": "Catalogue item 25-3",
+    "name": "Cinemax",
     "category": "100 ml Bottles",
     "capacity": [
       "30ML",
@@ -640,7 +652,7 @@
   },
   {
     "id": "gtc-26-01",
-    "name": "Catalogue item 26-1",
+    "name": "Room Freshner",
     "category": "Room Fresheners",
     "capacity": [
       "135ML"
@@ -650,7 +662,7 @@
   },
   {
     "id": "gtc-26-02",
-    "name": "Catalogue item 26-2",
+    "name": "Room Freshner",
     "category": "Room Fresheners",
     "capacity": [
       "250ML"
@@ -660,147 +672,147 @@
   },
   {
     "id": "gtc-27-01",
-    "name": "Catalogue item 27-1",
+    "name": "Fancy Perfume Bottles",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 27,
     "image": "/images/page-27-item-01.webp"
   },
   {
     "id": "gtc-27-02",
-    "name": "Catalogue item 27-2",
+    "name": "Fancy Perfume Bottles",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 27,
     "image": "/images/page-27-item-02.webp"
   },
   {
     "id": "gtc-27-03",
-    "name": "Catalogue item 27-3",
+    "name": "Fancy Perfume Bottles",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 27,
     "image": "/images/page-27-item-03.webp"
   },
   {
     "id": "gtc-28-01",
-    "name": "Catalogue item 28-1",
+    "name": "Fancy Perfume Bottles",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 28,
     "image": "/images/page-28-item-01.webp"
   },
   {
     "id": "gtc-28-02",
-    "name": "Catalogue item 28-2",
+    "name": "Fancy Perfume Bottles",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 28,
     "image": "/images/page-28-item-02.webp"
   },
   {
     "id": "gtc-28-03",
-    "name": "Catalogue item 28-3",
+    "name": "Fancy Perfume Bottles",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 28,
     "image": "/images/page-28-item-03.webp"
   },
   {
     "id": "gtc-29-01",
-    "name": "Catalogue item 29-1",
+    "name": "Fancy Perfume Bottles",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 29,
     "image": "/images/page-29-item-01.webp"
   },
   {
     "id": "gtc-29-02",
-    "name": "Catalogue item 29-2",
+    "name": "Fancy Perfume Bottles",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 29,
     "image": "/images/page-29-item-02.webp"
   },
   {
     "id": "gtc-29-03",
-    "name": "Catalogue item 29-3",
+    "name": "Fancy Perfume Bottles",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 29,
     "image": "/images/page-29-item-03.webp"
   },
   {
     "id": "gtc-30-01",
-    "name": "Catalogue item 30-1",
+    "name": "Fancy Perfume Bottles",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 30,
     "image": "/images/page-30-item-01.webp"
   },
   {
     "id": "gtc-30-02",
-    "name": "Catalogue item 30-2",
+    "name": "Fancy Perfume Bottles",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 30,
     "image": "/images/page-30-item-02.webp"
   },
   {
     "id": "gtc-30-03",
-    "name": "Catalogue item 30-3",
+    "name": "Fancy Perfume Bottles",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 30,
     "image": "/images/page-30-item-03.webp"
   },
   {
     "id": "gtc-31-01",
-    "name": "Catalogue item 31-1",
+    "name": "Fancy Perfume Bottles",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 31,
     "image": "/images/page-31-item-01.webp"
   },
   {
     "id": "gtc-31-02",
-    "name": "Catalogue item 31-2",
+    "name": "Fancy Perfume Bottles",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 31,
     "image": "/images/page-31-item-02.webp"
   },
   {
     "id": "gtc-31-03",
-    "name": "Catalogue item 31-3",
+    "name": "Fancy Perfume Bottles",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 31,
     "image": "/images/page-31-item-03.webp"
   },
   {
     "id": "gtc-32-01",
-    "name": "Catalogue item 32-1",
+    "name": "Fancy Perfume Bottles",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 32,
     "image": "/images/page-32-item-01.webp"
   },
   {
     "id": "gtc-32-02",
-    "name": "Catalogue item 32-2",
+    "name": "Fancy Perfume Bottles",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 32,
     "image": "/images/page-32-item-02.webp"
   },
   {
     "id": "gtc-32-03",
-    "name": "Catalogue item 32-3",
+    "name": "Fancy Perfume Bottles",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 32,
     "image": "/images/page-32-item-03.webp"
   },
   {
     "id": "gtc-33-01",
-    "name": "Catalogue item 33-1",
+    "name": "Fancy Perfume Caps",
     "category": "Fancy Perfume Caps",
     "sourcePage": 33,
     "image": "/images/page-33-item-01.webp"
   },
   {
     "id": "gtc-33-02",
-    "name": "Catalogue item 33-2",
+    "name": "Fancy Perfume Caps",
     "category": "Fancy Perfume Caps",
     "sourcePage": 33,
     "image": "/images/page-33-item-02.webp"
   },
   {
     "id": "gtc-34-01",
-    "name": "Catalogue item 34-1",
+    "name": "Pet Balm Rollon",
     "category": "PET Bottles",
     "capacity": [
       "10ML"
@@ -810,7 +822,7 @@
   },
   {
     "id": "gtc-34-02",
-    "name": "Catalogue item 34-2",
+    "name": "Boston with Pump",
     "category": "PET Bottles",
     "capacity": [
       "100ML"
@@ -820,7 +832,7 @@
   },
   {
     "id": "gtc-34-03",
-    "name": "Catalogue item 34-3",
+    "name": "Agro",
     "category": "PET Bottles",
     "capacity": [
       "30ML"
@@ -830,7 +842,7 @@
   },
   {
     "id": "gtc-35-01",
-    "name": "Catalogue item 35-1",
+    "name": "Pet Bottle with Spray",
     "category": "PET Bottles",
     "capacity": [
       "50ML",

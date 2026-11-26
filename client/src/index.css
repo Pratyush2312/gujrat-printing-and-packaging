@@ -9,13 +9,19 @@
     border: 1px solid var(--color-brand-red);
     display: inline-flex;
     align-items: center;
+    width: 20%;
     font: bolder;
-    font-size: x-small;
+    font-size: small;
     text-transform: uppercase;
     letter-spacing: 0.1em;
     
 }
 
-.position-button .velmora-position-aware__text {
+.position-button .velmora-position-aware__text,
+.position-button-whatsapp .velmora-position-aware__text {
     mix-blend-mode: normal;
+}
+
+.position-button-whatsapp{
+    width: 100%;
 }
