@@ -4,12 +4,13 @@ import {
   SlidersHorizontal,
   ArrowUpRight,
   X,
+  ChevronLeft,
+  ChevronRight,
   ChevronDown,
   Package,
 } from "lucide-react";
 import productsData from "../data/products.json";
-import { PositionAwareButton } from 'tatva-ui';
-
+import { PositionAwareButton } from "tatva-ui";
 const categories = [
   { label: "All Products", value: "all" },
   { label: "1–2ml Testers", value: "1-2ml" },
@@ -21,6 +22,8 @@ const categories = [
   { label: "Fancy Perfume Bottles", value: "fancy" },
   { label: "Perfume Caps", value: "caps" },
   { label: "PET Bottles", value: "pet" },
+  { label: "Packaging", value: "packaging" },
+  { label: "Perfumary Accessories", value: "perfumery-accessories" },
 ];
 
 // Match category labels from the extracted PDF data.
@@ -33,7 +36,7 @@ const getCategory = (value = "") => {
 
   if (text.includes("20/30")) return "20-30ml";
 
-  if ( text.includes("50/60")) return "50-60ml";
+  if (text.includes("50/60")) return "50-60ml";
 
   if (text.includes("100 ml")) return "100ml";
 
@@ -66,29 +69,85 @@ const products = (
 }));
 
 function ProductCard({ product, onView }) {
+  const [activeIndex, setActiveIndex] = useState(0);
+
+  const images = Array.isArray(product.image)
+    ? product.image
+    : product.image
+      ? [product.image]
+      : [];
+
+  const nextImage = (e) => {
+    e.stopPropagation();
+    setActiveIndex((prev) => (prev + 1) % images.length);
+  };
+
+  const prevImage = (e) => {
+    e.stopPropagation();
+    setActiveIndex((prev) => (prev - 1 + images.length) % images.length);
+  };
   return (
     <article className="group min-w-0">
-      <button
-        type="button"
-        onClick={() => onView(product)}
-        className="relative block aspect-square w-full overflow-hidden border border-[#E9E9E9] bg-white p-4">
-        {product.image ? (
-          <img
-            src={product.image}
-            alt={product.name}
-            loading="lazy"
-            className="h-full w-full object-contain transition-transform duration-300 group-hover:scale-[1.035]"
-          />
-        ) : (
-          <div className="flex h-full items-center justify-center text-[#BBB]">
-            <Package size={38} strokeWidth={1} />
-          </div>
-        )}
+      <div className="relative aspect-square w-full overflow-hidden border border-[#E9E9E9] bg-white">
+        <button
+          type="button"
+          onClick={() => onView(product)}
+          className="block h-full w-full cursor-pointer p-4">
+          {images.length > 0 ? (
+            <img
+              src={images[activeIndex] || images[0]}
+              alt={product.name}
+              loading="lazy"
+              className="h-full w-full object-contain transition-transform duration-300 group-hover:scale-[1.035]"
+            />
+          ) : (
+            <Package size={40} className="mx-auto text-neutral-300" />
+          )}
 
-        <span className="absolute bottom-3 right-3 flex h-9 w-9 items-center justify-center bg-white text-[#222] opacity-0 transition-opacity group-hover:opacity-100">
-          <ArrowUpRight size={17} />
-        </span>
-      </button>
+          <span className="absolute bottom-3 right-3 flex h-9 w-9 items-center justify-center bg-white text-[#222] opacity-0 transition-opacity group-hover:opacity-100">
+            <ArrowUpRight size={17} />
+          </span>
+        </button>
+
+        {images.length > 1 && (
+          <>
+            {/* Previous */}
+            <button
+              type="button"
+              onClick={prevImage}
+              aria-label="Previous image"
+              className="absolute left-2 top-1/2 z-10 flex size-8 -translate-y-1/2 cursor-pointer items-center justify-center border border-neutral-200 bg-white transition-all hover:text-brand-red md:opacity-0 md:group-hover:opacity-100 focus-visible:opacity-100">
+              <ChevronLeft size={16} />
+            </button>
+
+            {/* Next */}
+            <button
+              type="button"
+              onClick={nextImage}
+              aria-label="Next image"
+              className="absolute right-2 top-1/2 z-10 flex size-8 -translate-y-1/2 cursor-pointer items-center justify-center border border-neutral-200 bg-white transition-all hover:text-brand-red md:opacity-0 md:group-hover:opacity-100 focus-visible:opacity-100">
+              <ChevronRight size={16} />
+            </button>
+
+            {/* Indicators */}
+            <div className="absolute bottom-4 left-1/2 flex -translate-x-1/2 items-center gap-1.5">
+              {images.map((_, index) => (
+                <button
+                  key={index}
+                  type="button"
+                  aria-label={`View image ${index + 1}`}
+                  onClick={() => setActiveIndex(index)}
+                  className={`h-1.5 cursor-pointer transition-all duration-200 ${
+                    activeIndex === index
+                      ? "w-4 bg-brand-red"
+                      : "w-1.5 bg-neutral-300"
+                  }`}
+                />
+              ))}
+            </div>
+          </>
+        )}
+      </div>
 
       <div className="pt-4">
         <p className="mb-1 text-[11px] uppercase tracking-[0.08em] text-[#999]">
@@ -122,6 +181,7 @@ function ProductCard({ product, onView }) {
 }
 
 function ProductModal({ product, onClose }) {
+  const [activeIndex, setActiveIndex] = useState(0);
   useEffect(() => {
     if (!product) return;
 
@@ -150,6 +210,19 @@ function ProductModal({ product, onClose }) {
     }. Please share availability and wholesale pricing.`,
   );
 
+  const images = Array.isArray(product.image)
+    ? product.image
+    : product.image
+      ? [product.image]
+      : [];
+
+  const nextImage = () => {
+    setActiveIndex((prev) => (prev + 1) % images.length);
+  };
+
+  const prevImage = () => {
+    setActiveIndex((prev) => (prev - 1 + images.length) % images.length);
+  };
   return (
     <div
       className="fixed inset-0 z-[100] flex items-center justify-center bg-black/60 p-4"
@@ -168,17 +241,58 @@ function ProductModal({ product, onClose }) {
           <X size={20} />
         </button>
 
-        <div className="flex min-h-[300px] items-center justify-center bg-white p-8 md:min-h-[470px]">
-          {product.image ? (
-            <img
-              src={product.image}
-              alt={product.name}
-              className="max-h-[380px] w-full object-contain"
-            />
-          ) : (
-            <Package size={50} className="text-[#CCC]" />
-          )}
-        </div>
+        {images.length > 0 ? (
+          <div className="relative flex w-full flex-col items-center gap-4">
+            <div className="relative flex w-full items-center justify-center">
+              <img
+                src={images[activeIndex] || images[0]}
+                alt={product.name}
+                className="max-h-[380px] w-full object-contain"
+              />
+
+              {images.length > 1 && (
+                <>
+                  <button
+                    type="button"
+                    onClick={prevImage}
+                    aria-label="Previous image"
+                    className="absolute left-2 flex size-9 cursor-pointer items-center justify-center border border-neutral-200 bg-white transition-colors hover:border-brand-red hover:text-brand-red">
+                    <ChevronLeft size={18} />
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={nextImage}
+                    aria-label="Next image"
+                    className="absolute right-2 flex size-9 cursor-pointer items-center justify-center border border-neutral-200 bg-white transition-colors hover:border-brand-red hover:text-brand-red">
+                    <ChevronRight size={18} />
+                  </button>
+                </>
+              )}
+            </div>
+
+            {/* Indicators */}
+            {images.length > 1 && (
+              <div className="flex items-center gap-2">
+                {images.map((_, index) => (
+                  <button
+                    key={index}
+                    type="button"
+                    onClick={() => setActiveIndex(index)}
+                    aria-label={`View image ${index + 1}`}
+                    className={`h-1.5 cursor-pointer transition-all duration-200 ${
+                      activeIndex === index
+                        ? "w-5 bg-brand-red"
+                        : "w-1.5 bg-neutral-300"
+                    }`}
+                  />
+                ))}
+              </div>
+            )}
+          </div>
+        ) : (
+          <Package size={50} className="text-[#CCC]" />
+        )}
 
         <div className="flex flex-col justify-center p-7 md:p-10">
           <span className="text-xs font-semibold uppercase tracking-[0.12em] text-brand-red">
@@ -293,28 +407,24 @@ export default function Catalogue() {
   return (
     <main className="min-h-screen bg-white text-[#191919]">
       {/* Page heading */}
-      <section className="border-b border-[#E8E8E8] bg-[#FAFAFA] px-6 pb-14 pt-36 md:px-12 md:pb-20">
-        <div className="mx-auto max-w-[1400px]">
-          <div className="mb-5 flex items-center gap-2 text-xs text-[#999]">
-            <a href="/" className="hover:text-brand-red">
+      <section className="border-b border-neutral-200 bg-white px-6 pb-8 pt-24 md:px-12 md:pt-28">
+        <div className="mx-auto flex max-w-[1400px] flex-col gap-5">
+          <div className="flex items-center gap-3 text-xs text-neutral-500">
+            <a href="/" className="transition-colors hover:text-brand-red">
               Home
             </a>
-            <span>/</span>
-            <span className="text-brand-red">Catalogue</span>
+            <span className="text-neutral-300">/</span>
+            <span className="text-neutral-900">Catalogue</span>
           </div>
+          <div className="flex flex-col gap-2">
+            <h1 className="text-3xl font-semibold tracking-tight md:text-4xl">
+              Product Catalogue
+            </h1>
 
-          <span className="text-xs font-semibold uppercase tracking-[0.15em] text-brand-red">
-            Gujrat Printing and Packaging
-          </span>
-
-          <h1 className="mt-4 text-5xl font-semibold tracking-[-0.06em] md:text-7xl">
-            Product Catalogue<span className="text-brand-red">.</span>
-          </h1>
-
-          <p className="mt-6 max-w-xl text-[15px] leading-7 text-[#777]">
-            Browse our collection of perfume bottles, glass packaging,
-            decorative bottles, caps, and accessories for wholesale enquiries.
-          </p>
+            <p className="text-sm leading-relaxed text-neutral-500">
+              Perfume bottles, glass packaging, caps and accessories.
+            </p>
+          </div>
         </div>
       </section>
 
@@ -456,7 +566,7 @@ export default function Catalogue() {
                         duration={400}
                         className="position-button">
                         <button
-                          onClick={() => setVisibleCount(v=>v+16)}
+                          onClick={() => setVisibleCount((v) => v + 16)}
                           className="inline-flex items-center gap-3 text-sm">
                           Load More Products
                         </button>

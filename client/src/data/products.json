@@ -4,99 +4,66 @@
     "name": "1/2ML Tester",
     "category": "1/2 ml Testers",
     "sourcePage": 2,
-    "image": "images/about.jpeg"
+    "image": [
+      "images/about.jpeg"
+    ]
   },
   {
     "id": "gtc-03-01",
     "name": "15ML Wim",
     "category": "5/15 ml Bottles",
     "sourcePage": 3,
-    "image": "images/15ml-Wim.jpeg"
+    "image": [
+      "images/15ml-Wim.jpeg"
+    ]
   },
   {
     "id": "gtc-03-02",
     "name": "Spray Bottles",
     "category": "5/15 ml Bottles",
     "sourcePage": 3,
-    "image": "images/collections/mini.png"
+    "image": [
+      "images/collections/mini.png"
+    ]
   },
   {
     "id": "gtc-04-01",
     "name": "VIP",
     "category": "20/30 ml Bottles",
-    "capacity":["20ML"],
+    "capacity": [
+      "20ML"
+    ],
     "sourcePage": 4,
-    "image": "/images/20-30ml-transparent.png"
+    "image": [
+      "/images/20-30ml-transparent.png"
+    ]
   },
   {
     "id": "gtc-04-02",
     "name": "Saab Coated",
     "category": "20/30 ml Bottles",
+    "colors": [
+      "Orange",
+      "Blue",
+      "Brown",
+      "Saffron",
+      "Green",
+      "Cyan",
+      "Transparent"
+    ],
     "capacity": [
       "20ML"
     ],
     "sourcePage": 4,
-    "image": "/images/20-30ml-orange.png"
-  },
-  {
-    "id": "gtc-04-03",
-    "name": "Saab Coated",
-    "category": "20/30 ml Bottles",
-    "capacity": [
-      "20ML"
-    ],
-    "sourcePage": 4,
-    "image": "/images/20-30ml-blue.png"
-  },
-  {
-    "id": "gtc-05-01",
-    "name": "Saab Coated",
-    "category": "20/30 ml Bottles",
-    "capacity": [
-      "20ML"
-    ],
-    "sourcePage": 5,
-    "image": "/images/20-30ml-brown.png"
-  },
-  {
-    "id": "gtc-05-02",
-    "name": "Saab Coated",
-    "category": "20/30 ml Bottles",
-    "capacity": [
-      "20ML"
-    ],
-    "sourcePage": 5,
-    "image": "/images/20-30ml-saffron.png"
-  },
-  {
-    "id": "gtc-05-03",
-    "name": "Saab Coated",
-    "category": "20/30 ml Bottles",
-    "capacity": [
-      "20ML"
-    ],
-    "sourcePage": 5,
-    "image": "/images/20-30ml-green.png"
-  },
-  {
-    "id": "gtc-06-01",
-    "name": "Saab Coated",
-    "category": "20/30 ml Bottles",
-    "capacity": [
-      "20ML"
-    ],
-    "sourcePage": 6,
-    "image": "/images/20-30ml-cyan.png"
-  },
-  {
-    "id": "gtc-06-02",
-    "name": "Saab",
-    "category": "20/30 ml Bottles",
-    "capacity": [
-      "20ML"
-    ],
-    "sourcePage": 6,
-    "image": "/images/20-30ml-saab-transparent.png"
+    "image": [
+      "/images/20-30ml-orange.png",
+      "/images/20-30ml-blue.png",
+      "/images/20-30ml-brown.png",
+      "/images/20-30ml-saffron.png",
+      "/images/20-30ml-green.png",
+      "/images/20-30ml-cyan.png",
+      "/images/20-30ml-saab-transparent.png"
+    ]
   },
   {
     "id": "gtc-06-03",
@@ -106,7 +73,9 @@
       "30ML"
     ],
     "sourcePage": 6,
-    "image": "/images/20-30ml-impression.png"
+    "image": [
+      "/images/20-30ml-impression.png"
+    ]
   },
   {
     "id": "gtc-07-01",
@@ -117,7 +86,9 @@
       "60ML"
     ],
     "sourcePage": 7,
-    "image": "/images/firdose.png"
+    "image": [
+      "/images/firdose.png"
+    ]
   },
   {
     "id": "gtc-07-02",
@@ -127,7 +98,9 @@
       "30ML"
     ],
     "sourcePage": 7,
-    "image": "/images/wild-passion.png"
+    "image": [
+      "/images/wild-passion.png"
+    ]
   },
   {
     "id": "gtc-07-03",
@@ -139,7 +112,9 @@
       "100ML"
     ],
     "sourcePage": 7,
-    "image": "/images/screw-neck.png"
+    "image": [
+      "/images/screw-neck.png"
+    ]
   },
   {
     "id": "gtc-08-01",
@@ -149,7 +124,9 @@
       "30ML"
     ],
     "sourcePage": 8,
-    "image": "/images/page-08-item-01.webp"
+    "image": [
+      "/images/lady-diana.png"
+    ]
   },
   {
     "id": "gtc-08-02",
@@ -159,7 +136,9 @@
       "30ML"
     ],
     "sourcePage": 8,
-    "image": "/images/page-08-item-02.webp"
+    "image": [
+      "/images/orbella.png"
+    ]
   },
   {
     "id": "gtc-08-03",
@@ -169,7 +148,9 @@
       "30ML"
     ],
     "sourcePage": 8,
-    "image": "/images/page-08-item-03.webp"
+    "image": [
+      "/images/ciril.png"
+    ]
   },
   {
     "id": "gtc-09-01",
@@ -179,7 +160,9 @@
       "30ML"
     ],
     "sourcePage": 9,
-    "image": "/images/page-09-item-01.webp"
+    "image": [
+      "/images/ps41.png"
+    ]
   },
   {
     "id": "gtc-09-02",
@@ -189,7 +172,9 @@
       "30ML"
     ],
     "sourcePage": 9,
-    "image": "/images/page-09-item-02.webp"
+    "image": [
+      "/images/varun.png"
+    ]
   },
   {
     "id": "gtc-09-03",
@@ -199,7 +184,9 @@
       "30ML"
     ],
     "sourcePage": 9,
-    "image": "/images/page-09-item-03.webp"
+    "image": [
+      "/images/jaco.png"
+    ]
   },
   {
     "id": "gtc-10-01",
@@ -209,7 +196,9 @@
       "30ML"
     ],
     "sourcePage": 10,
-    "image": "/images/page-10-item-01.webp"
+    "image": [
+      "/images/amore.png"
+    ]
   },
   {
     "id": "gtc-10-02",
@@ -219,7 +208,9 @@
       "30ML"
     ],
     "sourcePage": 10,
-    "image": "/images/page-10-item-02.webp"
+    "image": [
+      "/images/victor.png"
+    ]
   },
   {
     "id": "gtc-10-03",
@@ -229,7 +220,9 @@
       "30ML"
     ],
     "sourcePage": 10,
-    "image": "/images/page-10-item-03.webp"
+    "image": [
+      "/images/cube.png"
+    ]
   },
   {
     "id": "gtc-11-01",
@@ -239,7 +232,9 @@
       "30ML"
     ],
     "sourcePage": 11,
-    "image": "/images/page-11-item-01.webp"
+    "image": [
+      "/images/xoxo.png"
+    ]
   },
   {
     "id": "gtc-11-02",
@@ -249,7 +244,9 @@
       "30ML"
     ],
     "sourcePage": 11,
-    "image": "/images/page-11-item-02.webp"
+    "image": [
+      "/images/toll.png"
+    ]
   },
   {
     "id": "gtc-12-01",
@@ -259,7 +256,9 @@
       "30ML"
     ],
     "sourcePage": 12,
-    "image": "/images/page-12-item-01.webp"
+    "image": [
+      "/images/cube-transparent.png"
+    ]
   },
   {
     "id": "gtc-12-02",
@@ -269,7 +268,9 @@
       "30ML"
     ],
     "sourcePage": 12,
-    "image": "/images/page-12-item-02.webp"
+    "image": [
+      "/images/vip.png"
+    ]
   },
   {
     "id": "gtc-12-03",
@@ -279,7 +280,9 @@
       "30ML"
     ],
     "sourcePage": 12,
-    "image": "/images/page-12-item-03.webp"
+    "image": [
+      "/images/glorious.png"
+    ]
   },
   {
     "id": "gtc-13-01",
@@ -291,7 +294,9 @@
       "100ML"
     ],
     "sourcePage": 13,
-    "image": "/images/page-13-item-01.webp"
+    "image": [
+      "/images/c213.png"
+    ]
   },
   {
     "id": "gtc-13-02",
@@ -303,7 +308,9 @@
       "100ML"
     ],
     "sourcePage": 13,
-    "image": "/images/page-13-item-02.webp"
+    "image": [
+      "/images/cinemax.png"
+    ]
   },
   {
     "id": "gtc-13-03",
@@ -313,37 +320,28 @@
       "30ML"
     ],
     "sourcePage": 13,
-    "image": "/images/page-13-item-03.webp"
+    "image": [
+      "/images/tapper-ff.png"
+    ]
   },
   {
     "id": "gtc-14-01",
-    "name": "Brut Coated(Blue)",
+    "name": "Brut Coated",
     "category": "20/30 ml Bottles",
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink"
+    ],
     "capacity": [
       "30ML"
     ],
     "sourcePage": 14,
-    "image": "/images/page-14-item-01.webp"
-  },
-  {
-    "id": "gtc-14-02",
-    "name": "Brut Coated(Red)",
-    "category": "20/30 ml Bottles",
-    "capacity": [
-      "30ML"
-    ],
-    "sourcePage": 14,
-    "image": "/images/page-14-item-02.webp"
-  },
-  {
-    "id": "gtc-14-03",
-    "name": "Brut Coated(Pink)",
-    "category": "20/30 ml Bottles",
-    "capacity": [
-      "30ML"
-    ],
-    "sourcePage": 14,
-    "image": "/images/page-14-item-03.webp"
+    "image": [
+      "/images/brut-coated-blue.png",
+      "/images/brut-coated-red.png",
+      "/images/brut-coated-pink.png"
+    ]
   },
   {
     "id": "gtc-15-01",
@@ -353,57 +351,33 @@
       "30ML"
     ],
     "sourcePage": 15,
-    "image": "/images/page-15-item-01.webp"
+    "image": [
+      "/images/wind.png"
+    ]
   },
   {
     "id": "gtc-16-01",
     "name": "Victor Coated(Green)",
     "category": "50/60 ml Bottles",
+    "colors": [
+      "Emerald Green",
+      "Magenta Pink",
+      "Black Red Gradient",
+      "Red Blue Gradient",
+      "Golden Yellow"
+    ],
     "capacity": [
       "50ML"
     ],
     "sourcePage": 16,
-    "image": "/images/page-16-item-01.webp"
-  },
-  {
-    "id": "gtc-16-02",
-    "name": "Victor Coated(Pink)",
-    "category": "50/60 ml Bottles",
-    "capacity": [
-      "50ML"
-    ],
-    "sourcePage": 16,
-    "image": "/images/page-16-item-02.webp"
-  },
-  {
-    "id": "gtc-16-03",
-    "name": "Victor Coated(Red)",
-    "category": "50/60 ml Bottles",
-    "capacity": [
-      "50ML"
-    ],
-    "sourcePage": 16,
-    "image": "/images/page-16-item-03.webp"
-  },
-  {
-    "id": "gtc-17-01",
-    "name": "Victor Coated(Green)",
-    "category": "50/60 ml Bottles",
-    "capacity": [
-      "50ML"
-    ],
-    "sourcePage": 17,
-    "image": "/images/page-17-item-01.webp"
-  },
-  {
-    "id": "gtc-17-02",
-    "name": "Victor Coated(Yellow)",
-    "category": "50/60 ml Bottles",
-    "capacity": [
-      "50ML"
-    ],
-    "sourcePage": 17,
-    "image": "/images/page-17-item-02.webp"
+    "image": [
+      "/images/emerald-green.png",
+      "/images/magenta-pink.png",
+      "/images/magenta-pink.png",
+      "/images/black-red-gradient.png",
+      "/images/red-blue-gradient.png",
+      "/images/golden-yellow.png"
+    ]
   },
   {
     "id": "gtc-17-03",
@@ -413,7 +387,7 @@
       "50ML"
     ],
     "sourcePage": 17,
-    "image": "/images/page-17-item-03.webp"
+    "image": ["/images/transparent.png"]
   },
   {
     "id": "gtc-18-01",
@@ -423,7 +397,7 @@
       "50ML"
     ],
     "sourcePage": 18,
-    "image": "/images/page-18-item-01.webp"
+    "image": ["/images/tower.png"]
   },
   {
     "id": "gtc-18-02",
@@ -433,7 +407,7 @@
       "50ML"
     ],
     "sourcePage": 18,
-    "image": "/images/page-18-item-02.webp"
+    "image": ["/images/chaplin.png"]
   },
   {
     "id": "gtc-18-03",
@@ -443,7 +417,7 @@
       "50ML"
     ],
     "sourcePage": 18,
-    "image": "/images/page-18-item-03.webp"
+    "image": ["/images/red-orange.png"]
   },
   {
     "id": "gtc-19-01",
@@ -455,19 +429,7 @@
       "100ML"
     ],
     "sourcePage": 19,
-    "image": "/images/page-19-item-01.webp"
-  },
-  {
-    "id": "gtc-19-02",
-    "name": "Cinemax",
-    "category": "50/60 ml Bottles",
-    "capacity": [
-      "30ML",
-      "50ML",
-      "100ML"
-    ],
-    "sourcePage": 19,
-    "image": "/images/page-19-item-02.webp"
+    "image": ["/images/c213-1.png"]
   },
   {
     "id": "gtc-19-03",
@@ -477,7 +439,7 @@
       "50ML"
     ],
     "sourcePage": 19,
-    "image": "/images/page-19-item-03.webp"
+    "image": ["/images/victor-black.png"]
   },
   {
     "id": "gtc-20-01",
@@ -487,7 +449,7 @@
       "60ML"
     ],
     "sourcePage": 20,
-    "image": "/images/page-20-item-01.webp"
+    "image": ["/images/secret.png"]
   },
   {
     "id": "gtc-20-02",
@@ -497,7 +459,7 @@
       "60ML"
     ],
     "sourcePage": 20,
-    "image": "/images/page-20-item-02.webp"
+    "image": ["/images/rabbit.png"]
   },
   {
     "id": "gtc-20-03",
@@ -507,18 +469,7 @@
       "60ML"
     ],
     "sourcePage": 20,
-    "image": "/images/page-20-item-03.webp"
-  },
-  {
-    "id": "gtc-21-01",
-    "name": "Firdose",
-    "category": "50/60 ml Bottles",
-    "capacity": [
-      "30ML",
-      "60ML"
-    ],
-    "sourcePage": 21,
-    "image": "/images/page-21-item-01.webp"
+    "image": ["/images/craze.png"]
   },
   {
     "id": "gtc-21-02",
@@ -530,7 +481,7 @@
       "100ML"
     ],
     "sourcePage": 21,
-    "image": "/images/page-21-item-02.webp"
+    "image": ["/images/nf32.png"]
   },
   {
     "id": "gtc-21-03",
@@ -542,7 +493,7 @@
       "100ML"
     ],
     "sourcePage": 21,
-    "image": "/images/page-21-item-03.webp"
+    "image": ["/images/c213-2.png"]
   },
   {
     "id": "gtc-22-01",
@@ -552,7 +503,7 @@
       "60ML"
     ],
     "sourcePage": 22,
-    "image": "/images/page-22-item-01.webp"
+    "image": ["/images/triangle.png"]
   },
   {
     "id": "gtc-23-01",
@@ -562,7 +513,7 @@
       "100ML"
     ],
     "sourcePage": 23,
-    "image": "/images/page-23-item-01.webp"
+    "image": ["/images/agCola.png"]
   },
   {
     "id": "gtc-23-02",
@@ -572,7 +523,7 @@
       "100ML"
     ],
     "sourcePage": 23,
-    "image": "/images/page-23-item-02.webp"
+    "image": ["/images/nf32-frosted.png"]
   },
   {
     "id": "gtc-23-03",
@@ -582,7 +533,7 @@
       "100ML"
     ],
     "sourcePage": 23,
-    "image": "/images/page-23-item-03.webp"
+    "image": ["/images/warsaw.png"]
   },
   {
     "id": "gtc-24-01",
@@ -592,7 +543,7 @@
       "100ML"
     ],
     "sourcePage": 24,
-    "image": "/images/page-24-item-01.webp"
+    "image": ["/images/culture.png"]
   },
   {
     "id": "gtc-24-02",
@@ -602,7 +553,7 @@
       "100ML"
     ],
     "sourcePage": 24,
-    "image": "/images/page-24-item-02.webp"
+    "image": ["/images/window.png"]
   },
   {
     "id": "gtc-24-03",
@@ -612,44 +563,9 @@
       "100ML"
     ],
     "sourcePage": 24,
-    "image": "/images/page-24-item-03.webp"
+    "image": ["/images/champ.png"]
   },
-  {
-    "id": "gtc-25-01",
-    "name": "C213(Screwneck)",
-    "category": "100 ml Bottles",
-    "capacity": [
-      "30ML",
-      "60ML",
-      "100ML"
-    ],
-    "sourcePage": 25,
-    "image": "/images/page-25-item-01.webp"
-  },
-  {
-    "id": "gtc-25-02",
-    "name": "NF 32",
-    "category": "100 ml Bottles",
-    "capacity": [
-      "30ML",
-      "60ML",
-      "100ML"
-    ],
-    "sourcePage": 25,
-    "image": "/images/page-25-item-02.webp"
-  },
-  {
-    "id": "gtc-25-03",
-    "name": "Cinemax",
-    "category": "100 ml Bottles",
-    "capacity": [
-      "30ML",
-      "60ML",
-      "100ML"
-    ],
-    "sourcePage": 25,
-    "image": "/images/page-25-item-03.webp"
-  },
+
   {
     "id": "gtc-26-01",
     "name": "Room Freshner",
@@ -658,7 +574,7 @@
       "135ML"
     ],
     "sourcePage": 26,
-    "image": "/images/page-26-item-01.webp"
+    "image": ["/images/room-freshener-135ml.png"]
   },
   {
     "id": "gtc-26-02",
@@ -668,147 +584,58 @@
       "250ML"
     ],
     "sourcePage": 26,
-    "image": "/images/page-26-item-02.webp"
+    "image": ["/images/room-freshener-250ml.png"]
   },
   {
     "id": "gtc-27-01",
     "name": "Fancy Perfume Bottles",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 27,
-    "image": "/images/page-27-item-01.webp"
+    "image": [
+      "/images/classic.png",
+      "/images/diamond.png",
+      "/images/curve.png",
+      "/images/bear.png",
+      "/images/orb.png",
+      "/images/cool.png",
+      "/images/solid.png",
+      "/images/flame.png",
+      "/images/crystal.png",
+      "/images/royal.png",
+      "/images/gem.png",
+      "/images/heart.png",
+      "/images/loop.png",
+      "/images/arabic.png",
+      "/images/plate.png",
+      "/images/color.png",
+      "/images/ombre.png",
+      "/images/crown.png"
+    ]
   },
-  {
-    "id": "gtc-27-02",
-    "name": "Fancy Perfume Bottles",
-    "category": "Fancy Perfume Bottles",
-    "sourcePage": 27,
-    "image": "/images/page-27-item-02.webp"
-  },
-  {
-    "id": "gtc-27-03",
-    "name": "Fancy Perfume Bottles",
-    "category": "Fancy Perfume Bottles",
-    "sourcePage": 27,
-    "image": "/images/page-27-item-03.webp"
-  },
-  {
-    "id": "gtc-28-01",
-    "name": "Fancy Perfume Bottles",
-    "category": "Fancy Perfume Bottles",
-    "sourcePage": 28,
-    "image": "/images/page-28-item-01.webp"
-  },
-  {
-    "id": "gtc-28-02",
-    "name": "Fancy Perfume Bottles",
-    "category": "Fancy Perfume Bottles",
-    "sourcePage": 28,
-    "image": "/images/page-28-item-02.webp"
-  },
-  {
-    "id": "gtc-28-03",
-    "name": "Fancy Perfume Bottles",
-    "category": "Fancy Perfume Bottles",
-    "sourcePage": 28,
-    "image": "/images/page-28-item-03.webp"
-  },
-  {
-    "id": "gtc-29-01",
-    "name": "Fancy Perfume Bottles",
-    "category": "Fancy Perfume Bottles",
-    "sourcePage": 29,
-    "image": "/images/page-29-item-01.webp"
-  },
-  {
-    "id": "gtc-29-02",
-    "name": "Fancy Perfume Bottles",
-    "category": "Fancy Perfume Bottles",
-    "sourcePage": 29,
-    "image": "/images/page-29-item-02.webp"
-  },
-  {
-    "id": "gtc-29-03",
-    "name": "Fancy Perfume Bottles",
-    "category": "Fancy Perfume Bottles",
-    "sourcePage": 29,
-    "image": "/images/page-29-item-03.webp"
-  },
-  {
-    "id": "gtc-30-01",
-    "name": "Fancy Perfume Bottles",
-    "category": "Fancy Perfume Bottles",
-    "sourcePage": 30,
-    "image": "/images/page-30-item-01.webp"
-  },
-  {
-    "id": "gtc-30-02",
-    "name": "Fancy Perfume Bottles",
-    "category": "Fancy Perfume Bottles",
-    "sourcePage": 30,
-    "image": "/images/page-30-item-02.webp"
-  },
-  {
-    "id": "gtc-30-03",
-    "name": "Fancy Perfume Bottles",
-    "category": "Fancy Perfume Bottles",
-    "sourcePage": 30,
-    "image": "/images/page-30-item-03.webp"
-  },
-  {
-    "id": "gtc-31-01",
-    "name": "Fancy Perfume Bottles",
-    "category": "Fancy Perfume Bottles",
-    "sourcePage": 31,
-    "image": "/images/page-31-item-01.webp"
-  },
-  {
-    "id": "gtc-31-02",
-    "name": "Fancy Perfume Bottles",
-    "category": "Fancy Perfume Bottles",
-    "sourcePage": 31,
-    "image": "/images/page-31-item-02.webp"
-  },
-  {
-    "id": "gtc-31-03",
-    "name": "Fancy Perfume Bottles",
-    "category": "Fancy Perfume Bottles",
-    "sourcePage": 31,
-    "image": "/images/page-31-item-03.webp"
-  },
-  {
-    "id": "gtc-32-01",
-    "name": "Fancy Perfume Bottles",
-    "category": "Fancy Perfume Bottles",
-    "sourcePage": 32,
-    "image": "/images/page-32-item-01.webp"
-  },
-  {
-    "id": "gtc-32-02",
-    "name": "Fancy Perfume Bottles",
-    "category": "Fancy Perfume Bottles",
-    "sourcePage": 32,
-    "image": "/images/page-32-item-02.webp"
-  },
-  {
-    "id": "gtc-32-03",
-    "name": "Fancy Perfume Bottles",
-    "category": "Fancy Perfume Bottles",
-    "sourcePage": 32,
-    "image": "/images/page-32-item-03.webp"
-  },
+  
   {
     "id": "gtc-33-01",
     "name": "Fancy Perfume Caps",
     "category": "Fancy Perfume Caps",
     "sourcePage": 33,
-    "image": "/images/page-33-item-01.webp"
-  },
-  {
-    "id": "gtc-33-02",
-    "name": "Fancy Perfume Caps",
-    "category": "Fancy Perfume Caps",
-    "sourcePage": 33,
-    "image": "/images/page-33-item-02.webp"
+    "image": [
+      "/images/green.png",
+      "/images/clear.png",
+      "/images/woven.png",
+      "/images/goldbar.png",
+      "/images/gold.png",
+      "/images/royal-cap.png",
+      "/images/ball.png",
+      "/images/emerald.png",
+      "/images/silver.png",
+      "/images/black.png",
+      "/images/crown-cap.png",
+      "/images/facet.png",
+      "/images/knurl.png",
+      "/images/blue.png",
+      "/images/bronze.png",
+      "/images/mesh.png"
+    ]
   },
   {
     "id": "gtc-34-01",
@@ -818,7 +645,7 @@
       "10ML"
     ],
     "sourcePage": 34,
-    "image": "/images/page-34-item-01.webp"
+    "image": "/images/pet-balm-rollon.png"
   },
   {
     "id": "gtc-34-02",
@@ -828,7 +655,7 @@
       "100ML"
     ],
     "sourcePage": 34,
-    "image": "/images/page-34-item-02.webp"
+    "image": "/images/boston-pump.png"
   },
   {
     "id": "gtc-34-03",
@@ -838,7 +665,7 @@
       "30ML"
     ],
     "sourcePage": 34,
-    "image": "/images/page-34-item-03.webp"
+    "image": "/images/agro.png"
   },
   {
     "id": "gtc-35-01",
@@ -849,6 +676,6 @@
       "100ML"
     ],
     "sourcePage": 35,
-    "image": "/images/page-35-item-01.webp"
+    "image": "/images/pet-bottle-spray.png"
   }
 ]

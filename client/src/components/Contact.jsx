@@ -66,7 +66,7 @@ const Contact = () => {
                   <a
                     href="mailto:mitesh@gujratading.com"
                     className="mt-2 block break-all text-lg font-medium">
-                    mitesh@gujratading.com
+                    rounakp0751@gmail.com
                   </a>
                 </div>
               </div>
@@ -80,7 +80,7 @@ const Contact = () => {
                     Address
                   </p>
                   <p className="mt-2 max-w-sm text-lg leading-7">
-                    P-40, India Exchange Place, Ground Floor, Kolkata – 700001
+                    7 No. Ezra Street, Bottle Galli, LaL Bazar, Kolkata – 700001
                   </p>
                 </div>
               </div>
@@ -89,7 +89,7 @@ const Contact = () => {
         </div>
 
         <div className="mt-24 flex flex-col justify-between gap-4 border-t border-white/30 pt-7 text-xs text-white/70 md:flex-row">
-          <span>© {new Date().getFullYear()} Gujrat Trading Co.</span>
+          <span>© {new Date().getFullYear()} Gujrat Printing and Packaging</span>
           <span>The Bottle Experts</span>
         </div>
       </div>
