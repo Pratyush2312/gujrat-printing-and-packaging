@@ -387,7 +387,9 @@
       "50ML"
     ],
     "sourcePage": 17,
-    "image": ["/images/transparent.png"]
+    "image": [
+      "/images/transparent.png"
+    ]
   },
   {
     "id": "gtc-18-01",
@@ -397,7 +399,9 @@
       "50ML"
     ],
     "sourcePage": 18,
-    "image": ["/images/tower.png"]
+    "image": [
+      "/images/tower.png"
+    ]
   },
   {
     "id": "gtc-18-02",
@@ -407,7 +411,9 @@
       "50ML"
     ],
     "sourcePage": 18,
-    "image": ["/images/chaplin.png"]
+    "image": [
+      "/images/chaplin.png"
+    ]
   },
   {
     "id": "gtc-18-03",
@@ -417,7 +423,9 @@
       "50ML"
     ],
     "sourcePage": 18,
-    "image": ["/images/red-orange.png"]
+    "image": [
+      "/images/red-orange.png"
+    ]
   },
   {
     "id": "gtc-19-01",
@@ -429,7 +437,9 @@
       "100ML"
     ],
     "sourcePage": 19,
-    "image": ["/images/c213-1.png"]
+    "image": [
+      "/images/c213-1.png"
+    ]
   },
   {
     "id": "gtc-19-03",
@@ -439,7 +449,9 @@
       "50ML"
     ],
     "sourcePage": 19,
-    "image": ["/images/victor-black.png"]
+    "image": [
+      "/images/victor-black.png"
+    ]
   },
   {
     "id": "gtc-20-01",
@@ -449,7 +461,9 @@
       "60ML"
     ],
     "sourcePage": 20,
-    "image": ["/images/secret.png"]
+    "image": [
+      "/images/secret.png"
+    ]
   },
   {
     "id": "gtc-20-02",
@@ -459,7 +473,9 @@
       "60ML"
     ],
     "sourcePage": 20,
-    "image": ["/images/rabbit.png"]
+    "image": [
+      "/images/rabbit.png"
+    ]
   },
   {
     "id": "gtc-20-03",
@@ -469,7 +485,9 @@
       "60ML"
     ],
     "sourcePage": 20,
-    "image": ["/images/craze.png"]
+    "image": [
+      "/images/craze.png"
+    ]
   },
   {
     "id": "gtc-21-02",
@@ -481,7 +499,9 @@
       "100ML"
     ],
     "sourcePage": 21,
-    "image": ["/images/nf32.png"]
+    "image": [
+      "/images/nf32.png"
+    ]
   },
   {
     "id": "gtc-21-03",
@@ -493,7 +513,9 @@
       "100ML"
     ],
     "sourcePage": 21,
-    "image": ["/images/c213-2.png"]
+    "image": [
+      "/images/c213-2.png"
+    ]
   },
   {
     "id": "gtc-22-01",
@@ -503,7 +525,9 @@
       "60ML"
     ],
     "sourcePage": 22,
-    "image": ["/images/triangle.png"]
+    "image": [
+      "/images/triangle.png"
+    ]
   },
   {
     "id": "gtc-23-01",
@@ -513,7 +537,9 @@
       "100ML"
     ],
     "sourcePage": 23,
-    "image": ["/images/agCola.png"]
+    "image": [
+      "/images/agCola.png"
+    ]
   },
   {
     "id": "gtc-23-02",
@@ -523,7 +549,9 @@
       "100ML"
     ],
     "sourcePage": 23,
-    "image": ["/images/nf32-frosted.png"]
+    "image": [
+      "/images/nf32-frosted.png"
+    ]
   },
   {
     "id": "gtc-23-03",
@@ -533,7 +561,9 @@
       "100ML"
     ],
     "sourcePage": 23,
-    "image": ["/images/warsaw.png"]
+    "image": [
+      "/images/warsaw.png"
+    ]
   },
   {
     "id": "gtc-24-01",
@@ -543,7 +573,9 @@
       "100ML"
     ],
     "sourcePage": 24,
-    "image": ["/images/culture.png"]
+    "image": [
+      "/images/culture.png"
+    ]
   },
   {
     "id": "gtc-24-02",
@@ -553,7 +585,9 @@
       "100ML"
     ],
     "sourcePage": 24,
-    "image": ["/images/window.png"]
+    "image": [
+      "/images/window.png"
+    ]
   },
   {
     "id": "gtc-24-03",
@@ -563,9 +597,10 @@
       "100ML"
     ],
     "sourcePage": 24,
-    "image": ["/images/champ.png"]
+    "image": [
+      "/images/champ.png"
+    ]
   },
-
   {
     "id": "gtc-26-01",
     "name": "Room Freshner",
@@ -574,7 +609,9 @@
       "135ML"
     ],
     "sourcePage": 26,
-    "image": ["/images/room-freshener-135ml.png"]
+    "image": [
+      "/images/room-freshener-135ml.png"
+    ]
   },
   {
     "id": "gtc-26-02",
@@ -584,7 +621,9 @@
       "250ML"
     ],
     "sourcePage": 26,
-    "image": ["/images/room-freshener-250ml.png"]
+    "image": [
+      "/images/room-freshener-250ml.png"
+    ]
   },
   {
     "id": "gtc-27-01",
@@ -592,48 +631,303 @@
     "category": "Fancy Perfume Bottles",
     "sourcePage": 27,
     "image": [
-      "/images/classic.png",
-      "/images/diamond.png",
-      "/images/curve.png",
-      "/images/bear.png",
-      "/images/orb.png",
-      "/images/cool.png",
-      "/images/solid.png",
-      "/images/flame.png",
-      "/images/crystal.png",
-      "/images/royal.png",
-      "/images/gem.png",
-      "/images/heart.png",
-      "/images/loop.png",
-      "/images/arabic.png",
-      "/images/plate.png",
-      "/images/color.png",
-      "/images/ombre.png",
+      "/images/classic.png"
+    ]
+  },
+  {
+    "id": "gtc-27-02",
+    "name": "Fancy Perfume Bottles",
+    "category": "Fancy Perfume Bottles",
+    "sourcePage": 27,
+    "image": [
+      "/images/diamond.png"
+    ]
+  },
+  {
+    "id": "gtc-27-03",
+    "name": "Fancy Perfume Bottles",
+    "category": "Fancy Perfume Bottles",
+    "sourcePage": 27,
+    "image": [
+      "/images/curve.png"
+    ]
+  },
+  {
+    "id": "gtc-27-04",
+    "name": "Fancy Perfume Bottles",
+    "category": "Fancy Perfume Bottles",
+    "sourcePage": 27,
+    "image": [
+      "/images/bear.png"
+    ]
+  },
+  {
+    "id": "gtc-27-05",
+    "name": "Fancy Perfume Bottles",
+    "category": "Fancy Perfume Bottles",
+    "sourcePage": 27,
+    "image": [
+      "/images/orb.png"
+    ]
+  },
+  {
+    "id": "gtc-27-06",
+    "name": "Fancy Perfume Bottles",
+    "category": "Fancy Perfume Bottles",
+    "sourcePage": 27,
+    "image": [
+      "/images/cool.png"
+    ]
+  },
+  {
+    "id": "gtc-27-07",
+    "name": "Fancy Perfume Bottles",
+    "category": "Fancy Perfume Bottles",
+    "sourcePage": 27,
+    "image": [
+      "/images/solid.png"
+    ]
+  },
+  {
+    "id": "gtc-27-08",
+    "name": "Fancy Perfume Bottles",
+    "category": "Fancy Perfume Bottles",
+    "sourcePage": 27,
+    "image": [
+      "/images/flame.png"
+    ]
+  },
+  {
+    "id": "gtc-27-09",
+    "name": "Fancy Perfume Bottles",
+    "category": "Fancy Perfume Bottles",
+    "sourcePage": 27,
+    "image": [
+      "/images/crystal.png"
+    ]
+  },
+  {
+    "id": "gtc-27-10",
+    "name": "Fancy Perfume Bottles",
+    "category": "Fancy Perfume Bottles",
+    "sourcePage": 27,
+    "image": [
+      "/images/royal.png"
+    ]
+  },
+  {
+    "id": "gtc-27-11",
+    "name": "Fancy Perfume Bottles",
+    "category": "Fancy Perfume Bottles",
+    "sourcePage": 27,
+    "image": [
+      "/images/gem.png"
+    ]
+  },
+  {
+    "id": "gtc-27-12",
+    "name": "Fancy Perfume Bottles",
+    "category": "Fancy Perfume Bottles",
+    "sourcePage": 27,
+    "image": [
+      "/images/heart.png"
+    ]
+  },
+  {
+    "id": "gtc-27-13",
+    "name": "Fancy Perfume Bottles",
+    "category": "Fancy Perfume Bottles",
+    "sourcePage": 27,
+    "image": [
+      "/images/loop.png"
+    ]
+  },
+  {
+    "id": "gtc-27-14",
+    "name": "Fancy Perfume Bottles",
+    "category": "Fancy Perfume Bottles",
+    "sourcePage": 27,
+    "image": [
+      "/images/arabic.png"
+    ]
+  },
+  {
+    "id": "gtc-27-15",
+    "name": "Fancy Perfume Bottles",
+    "category": "Fancy Perfume Bottles",
+    "sourcePage": 27,
+    "image": [
+      "/images/plate.png"
+    ]
+  },
+  {
+    "id": "gtc-27-16",
+    "name": "Fancy Perfume Bottles",
+    "category": "Fancy Perfume Bottles",
+    "sourcePage": 27,
+    "image": [
+      "/images/color.png"
+    ]
+  },
+  {
+    "id": "gtc-27-17",
+    "name": "Fancy Perfume Bottles",
+    "category": "Fancy Perfume Bottles",
+    "sourcePage": 27,
+    "image": [
+      "/images/ombre.png"
+    ]
+  },
+  {
+    "id": "gtc-27-18",
+    "name": "Fancy Perfume Bottles",
+    "category": "Fancy Perfume Bottles",
+    "sourcePage": 27,
+    "image": [
       "/images/crown.png"
     ]
   },
-  
   {
     "id": "gtc-33-01",
     "name": "Fancy Perfume Caps",
     "category": "Fancy Perfume Caps",
     "sourcePage": 33,
     "image": [
-      "/images/green.png",
-      "/images/clear.png",
-      "/images/woven.png",
-      "/images/goldbar.png",
-      "/images/gold.png",
-      "/images/royal-cap.png",
-      "/images/ball.png",
-      "/images/emerald.png",
-      "/images/silver.png",
-      "/images/black.png",
-      "/images/crown-cap.png",
-      "/images/facet.png",
-      "/images/knurl.png",
-      "/images/blue.png",
-      "/images/bronze.png",
+      "/images/green.png"
+    ]
+  },
+  {
+    "id": "gtc-33-02",
+    "name": "Fancy Perfume Caps",
+    "category": "Fancy Perfume Caps",
+    "sourcePage": 33,
+    "image": [
+      "/images/clear.png"
+    ]
+  },
+  {
+    "id": "gtc-33-03",
+    "name": "Fancy Perfume Caps",
+    "category": "Fancy Perfume Caps",
+    "sourcePage": 33,
+    "image": [
+      "/images/woven.png"
+    ]
+  },
+  {
+    "id": "gtc-33-04",
+    "name": "Fancy Perfume Caps",
+    "category": "Fancy Perfume Caps",
+    "sourcePage": 33,
+    "image": [
+      "/images/goldbar.png"
+    ]
+  },
+  {
+    "id": "gtc-33-05",
+    "name": "Fancy Perfume Caps",
+    "category": "Fancy Perfume Caps",
+    "sourcePage": 33,
+    "image": [
+      "/images/gold.png"
+    ]
+  },
+  {
+    "id": "gtc-33-06",
+    "name": "Fancy Perfume Caps",
+    "category": "Fancy Perfume Caps",
+    "sourcePage": 33,
+    "image": [
+      "/images/royal-cap.png"
+    ]
+  },
+  {
+    "id": "gtc-33-07",
+    "name": "Fancy Perfume Caps",
+    "category": "Fancy Perfume Caps",
+    "sourcePage": 33,
+    "image": [
+      "/images/ball.png"
+    ]
+  },
+  {
+    "id": "gtc-33-08",
+    "name": "Fancy Perfume Caps",
+    "category": "Fancy Perfume Caps",
+    "sourcePage": 33,
+    "image": [
+      "/images/emerald.png"
+    ]
+  },
+  {
+    "id": "gtc-33-09",
+    "name": "Fancy Perfume Caps",
+    "category": "Fancy Perfume Caps",
+    "sourcePage": 33,
+    "image": [
+      "/images/silver.png"
+    ]
+  },
+  {
+    "id": "gtc-33-10",
+    "name": "Fancy Perfume Caps",
+    "category": "Fancy Perfume Caps",
+    "sourcePage": 33,
+    "image": [
+      "/images/black.png"
+    ]
+  },
+  {
+    "id": "gtc-33-11",
+    "name": "Fancy Perfume Caps",
+    "category": "Fancy Perfume Caps",
+    "sourcePage": 33,
+    "image": [
+      "/images/crown-cap.png"
+    ]
+  },
+  {
+    "id": "gtc-33-12",
+    "name": "Fancy Perfume Caps",
+    "category": "Fancy Perfume Caps",
+    "sourcePage": 33,
+    "image": [
+      "/images/facet.png"
+    ]
+  },
+  {
+    "id": "gtc-33-13",
+    "name": "Fancy Perfume Caps",
+    "category": "Fancy Perfume Caps",
+    "sourcePage": 33,
+    "image": [
+      "/images/knurl.png"
+    ]
+  },
+  {
+    "id": "gtc-33-14",
+    "name": "Fancy Perfume Caps",
+    "category": "Fancy Perfume Caps",
+    "sourcePage": 33,
+    "image": [
+      "/images/blue.png"
+    ]
+  },
+  {
+    "id": "gtc-33-15",
+    "name": "Fancy Perfume Caps",
+    "category": "Fancy Perfume Caps",
+    "sourcePage": 33,
+    "image": [
+      "/images/bronze.png"
+    ]
+  },
+  {
+    "id": "gtc-33-16",
+    "name": "Fancy Perfume Caps",
+    "category": "Fancy Perfume Caps",
+    "sourcePage": 33,
+    "image": [
       "/images/mesh.png"
     ]
   },
