@@ -1,6 +1,6 @@
 [
   {
-    "id": "gtc-02-01",
+    "id": "gpp-001",
     "name": "1/2ML Tester",
     "category": "1/2 ml Testers",
     "sourcePage": 2,
@@ -9,7 +9,7 @@
     ]
   },
   {
-    "id": "gtc-03-01",
+    "id": "gpp-002",
     "name": "15ML Wim",
     "category": "5/15 ml Bottles",
     "sourcePage": 3,
@@ -18,7 +18,7 @@
     ]
   },
   {
-    "id": "gtc-03-02",
+    "id": "gpp-003",
     "name": "Spray Bottles",
     "category": "5/15 ml Bottles",
     "sourcePage": 3,
@@ -27,7 +27,7 @@
     ]
   },
   {
-    "id": "gtc-04-01",
+    "id": "gpp-004",
     "name": "VIP",
     "category": "20/30 ml Bottles",
     "capacity": [
@@ -39,7 +39,7 @@
     ]
   },
   {
-    "id": "gtc-04-02",
+    "id": "gpp-005",
     "name": "Saab Coated",
     "category": "20/30 ml Bottles",
     "colors": [
@@ -66,7 +66,7 @@
     ]
   },
   {
-    "id": "gtc-06-03",
+    "id": "gpp-006",
     "name": "Impression",
     "category": "20/30 ml Bottles",
     "capacity": [
@@ -78,7 +78,7 @@
     ]
   },
   {
-    "id": "gtc-07-01",
+    "id": "gpp-007",
     "name": "Firdose",
     "category": "20/30 ml Bottles",
     "capacity": [
@@ -91,7 +91,7 @@
     ]
   },
   {
-    "id": "gtc-07-02",
+    "id": "gpp-008",
     "name": "Wild Passion",
     "category": "20/30 ml Bottles",
     "capacity": [
@@ -103,21 +103,7 @@
     ]
   },
   {
-    "id": "gtc-07-03",
-    "name": "C213(Screwneck)",
-    "category": "20/30 ml Bottles",
-    "capacity": [
-      "30ML",
-      "60ML",
-      "100ML"
-    ],
-    "sourcePage": 7,
-    "image": [
-      "/images/screw-neck.png"
-    ]
-  },
-  {
-    "id": "gtc-08-01",
+    "id": "gpp-009",
     "name": "Lady Diana",
     "category": "20/30 ml Bottles",
     "capacity": [
@@ -129,7 +115,7 @@
     ]
   },
   {
-    "id": "gtc-08-02",
+    "id": "gpp-010",
     "name": "Orbella",
     "category": "20/30 ml Bottles",
     "capacity": [
@@ -141,7 +127,7 @@
     ]
   },
   {
-    "id": "gtc-08-03",
+    "id": "gpp-011",
     "name": "Ciril",
     "category": "20/30 ml Bottles",
     "capacity": [
@@ -153,7 +139,7 @@
     ]
   },
   {
-    "id": "gtc-09-01",
+    "id": "gpp-012",
     "name": "PS41",
     "category": "20/30 ml Bottles",
     "capacity": [
@@ -165,7 +151,7 @@
     ]
   },
   {
-    "id": "gtc-09-02",
+    "id": "gpp-013",
     "name": "Varun",
     "category": "20/30 ml Bottles",
     "capacity": [
@@ -177,7 +163,7 @@
     ]
   },
   {
-    "id": "gtc-09-03",
+    "id": "gpp-014",
     "name": "Jaco",
     "category": "20/30 ml Bottles",
     "capacity": [
@@ -189,7 +175,7 @@
     ]
   },
   {
-    "id": "gtc-10-01",
+    "id": "gpp-015",
     "name": "Amore",
     "category": "20/30 ml Bottles",
     "capacity": [
@@ -201,7 +187,7 @@
     ]
   },
   {
-    "id": "gtc-10-02",
+    "id": "gpp-016",
     "name": "Victor",
     "category": "20/30 ml Bottles",
     "capacity": [
@@ -213,7 +199,7 @@
     ]
   },
   {
-    "id": "gtc-10-03",
+    "id": "gpp-017",
     "name": "Cube",
     "category": "20/30 ml Bottles",
     "capacity": [
@@ -225,7 +211,7 @@
     ]
   },
   {
-    "id": "gtc-11-01",
+    "id": "gpp-018",
     "name": "Xoxo",
     "category": "20/30 ml Bottles",
     "capacity": [
@@ -237,7 +223,7 @@
     ]
   },
   {
-    "id": "gtc-11-02",
+    "id": "gpp-019",
     "name": "Toll",
     "category": "20/30 ml Bottles",
     "capacity": [
@@ -249,7 +235,7 @@
     ]
   },
   {
-    "id": "gtc-12-01",
+    "id": "gpp-020",
     "name": "Cube",
     "category": "20/30 ml Bottles",
     "capacity": [
@@ -261,7 +247,7 @@
     ]
   },
   {
-    "id": "gtc-12-02",
+    "id": "gpp-021",
     "name": "VIP",
     "category": "20/30 ml Bottles",
     "capacity": [
@@ -273,7 +259,7 @@
     ]
   },
   {
-    "id": "gtc-12-03",
+    "id": "gpp-022",
     "name": "Glorious",
     "category": "20/30 ml Bottles",
     "capacity": [
@@ -285,21 +271,7 @@
     ]
   },
   {
-    "id": "gtc-13-01",
-    "name": "C213",
-    "category": "20/30 ml Bottles",
-    "capacity": [
-      "30ML",
-      "50ML",
-      "100ML"
-    ],
-    "sourcePage": 13,
-    "image": [
-      "/images/c213.png"
-    ]
-  },
-  {
-    "id": "gtc-13-02",
+    "id": "gpp-023",
     "name": "Cinemax",
     "category": "20/30 ml Bottles",
     "capacity": [
@@ -313,7 +285,7 @@
     ]
   },
   {
-    "id": "gtc-13-03",
+    "id": "gpp-024",
     "name": "Tapper(F/F)",
     "category": "20/30 ml Bottles",
     "capacity": [
@@ -325,7 +297,7 @@
     ]
   },
   {
-    "id": "gtc-14-01",
+    "id": "gpp-025",
     "name": "Brut Coated",
     "category": "20/30 ml Bottles",
     "colors": [
@@ -344,7 +316,7 @@
     ]
   },
   {
-    "id": "gtc-15-01",
+    "id": "gpp-026",
     "name": "Wind",
     "category": "20/30 ml Bottles",
     "capacity": [
@@ -356,8 +328,8 @@
     ]
   },
   {
-    "id": "gtc-16-01",
-    "name": "Victor Coated(Green)",
+    "id": "gpp-027",
+    "name": "Victor Coated",
     "category": "50/60 ml Bottles",
     "colors": [
       "Emerald Green",
@@ -380,7 +352,7 @@
     ]
   },
   {
-    "id": "gtc-17-03",
+    "id": "gpp-028",
     "name": "Perfume",
     "category": "50/60 ml Bottles",
     "capacity": [
@@ -392,7 +364,7 @@
     ]
   },
   {
-    "id": "gtc-18-01",
+    "id": "gpp-029",
     "name": "Tower",
     "category": "50/60 ml Bottles",
     "capacity": [
@@ -404,7 +376,7 @@
     ]
   },
   {
-    "id": "gtc-18-02",
+    "id": "gpp-030",
     "name": "New Chaplin",
     "category": "50/60 ml Bottles",
     "capacity": [
@@ -416,7 +388,7 @@
     ]
   },
   {
-    "id": "gtc-18-03",
+    "id": "gpp-031",
     "name": "Cube",
     "category": "50/60 ml Bottles",
     "capacity": [
@@ -428,21 +400,7 @@
     ]
   },
   {
-    "id": "gtc-19-01",
-    "name": "C213",
-    "category": "50/60 ml Bottles",
-    "capacity": [
-      "30ML",
-      "50ML",
-      "100ML"
-    ],
-    "sourcePage": 19,
-    "image": [
-      "/images/c213-1.png"
-    ]
-  },
-  {
-    "id": "gtc-19-03",
+    "id": "gpp-032",
     "name": "Victor",
     "category": "50/60 ml Bottles",
     "capacity": [
@@ -454,7 +412,7 @@
     ]
   },
   {
-    "id": "gtc-20-01",
+    "id": "gpp-033",
     "name": "Secret",
     "category": "50/60 ml Bottles",
     "capacity": [
@@ -466,7 +424,7 @@
     ]
   },
   {
-    "id": "gtc-20-02",
+    "id": "gpp-034",
     "name": "Rabbit",
     "category": "50/60 ml Bottles",
     "capacity": [
@@ -478,7 +436,7 @@
     ]
   },
   {
-    "id": "gtc-20-03",
+    "id": "gpp-035",
     "name": "Craze",
     "category": "50/60 ml Bottles",
     "capacity": [
@@ -490,7 +448,7 @@
     ]
   },
   {
-    "id": "gtc-21-02",
+    "id": "gpp-036",
     "name": "NF 32",
     "category": "50/60 ml Bottles",
     "capacity": [
@@ -504,8 +462,8 @@
     ]
   },
   {
-    "id": "gtc-21-03",
-    "name": "C213",
+    "id": "gpp-037",
+    "name": "C213(Screwneck)",
     "category": "50/60 ml Bottles",
     "capacity": [
       "30ML",
@@ -518,7 +476,7 @@
     ]
   },
   {
-    "id": "gtc-22-01",
+    "id": "gpp-038",
     "name": "Triangle",
     "category": "50/60 ml Bottles",
     "capacity": [
@@ -530,7 +488,7 @@
     ]
   },
   {
-    "id": "gtc-23-01",
+    "id": "gpp-039",
     "name": "Ag Cola",
     "category": "100 ml Bottles",
     "capacity": [
@@ -542,7 +500,7 @@
     ]
   },
   {
-    "id": "gtc-23-02",
+    "id": "gpp-040",
     "name": "NF32 Frosted",
     "category": "100 ml Bottles",
     "capacity": [
@@ -554,7 +512,7 @@
     ]
   },
   {
-    "id": "gtc-23-03",
+    "id": "gpp-041",
     "name": "Warsaw",
     "category": "100 ml Bottles",
     "capacity": [
@@ -566,7 +524,7 @@
     ]
   },
   {
-    "id": "gtc-24-01",
+    "id": "gpp-042",
     "name": "Culture",
     "category": "100 ml Bottles",
     "capacity": [
@@ -578,7 +536,7 @@
     ]
   },
   {
-    "id": "gtc-24-02",
+    "id": "gpp-043",
     "name": "Window",
     "category": "100 ml Bottles",
     "capacity": [
@@ -590,7 +548,7 @@
     ]
   },
   {
-    "id": "gtc-24-03",
+    "id": "gpp-044",
     "name": "Champ",
     "category": "100 ml Bottles",
     "capacity": [
@@ -602,7 +560,7 @@
     ]
   },
   {
-    "id": "gtc-26-01",
+    "id": "gpp-045",
     "name": "Room Freshner",
     "category": "Room Fresheners",
     "capacity": [
@@ -614,7 +572,7 @@
     ]
   },
   {
-    "id": "gtc-26-02",
+    "id": "gpp-046",
     "name": "Room Freshner",
     "category": "Room Fresheners",
     "capacity": [
@@ -626,7 +584,7 @@
     ]
   },
   {
-    "id": "gtc-27-01",
+    "id": "gpp-047",
     "name": "Fancy Perfume Bottles",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 27,
@@ -635,7 +593,7 @@
     ]
   },
   {
-    "id": "gtc-27-02",
+    "id": "gpp-048",
     "name": "Fancy Perfume Bottles",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 27,
@@ -644,7 +602,7 @@
     ]
   },
   {
-    "id": "gtc-27-03",
+    "id": "gpp-049",
     "name": "Fancy Perfume Bottles",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 27,
@@ -653,7 +611,7 @@
     ]
   },
   {
-    "id": "gtc-27-04",
+    "id": "gpp-050",
     "name": "Fancy Perfume Bottles",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 27,
@@ -662,7 +620,7 @@
     ]
   },
   {
-    "id": "gtc-27-05",
+    "id": "gpp-051",
     "name": "Fancy Perfume Bottles",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 27,
@@ -671,7 +629,7 @@
     ]
   },
   {
-    "id": "gtc-27-06",
+    "id": "gpp-052",
     "name": "Fancy Perfume Bottles",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 27,
@@ -680,7 +638,7 @@
     ]
   },
   {
-    "id": "gtc-27-07",
+    "id": "gpp-053",
     "name": "Fancy Perfume Bottles",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 27,
@@ -689,7 +647,7 @@
     ]
   },
   {
-    "id": "gtc-27-08",
+    "id": "gpp-054",
     "name": "Fancy Perfume Bottles",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 27,
@@ -698,7 +656,7 @@
     ]
   },
   {
-    "id": "gtc-27-09",
+    "id": "gpp-055",
     "name": "Fancy Perfume Bottles",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 27,
@@ -707,7 +665,7 @@
     ]
   },
   {
-    "id": "gtc-27-10",
+    "id": "gpp-056",
     "name": "Fancy Perfume Bottles",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 27,
@@ -716,7 +674,7 @@
     ]
   },
   {
-    "id": "gtc-27-11",
+    "id": "gpp-057",
     "name": "Fancy Perfume Bottles",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 27,
@@ -725,7 +683,7 @@
     ]
   },
   {
-    "id": "gtc-27-12",
+    "id": "gpp-058",
     "name": "Fancy Perfume Bottles",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 27,
@@ -734,7 +692,7 @@
     ]
   },
   {
-    "id": "gtc-27-13",
+    "id": "gpp-059",
     "name": "Fancy Perfume Bottles",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 27,
@@ -743,7 +701,7 @@
     ]
   },
   {
-    "id": "gtc-27-14",
+    "id": "gpp-060",
     "name": "Fancy Perfume Bottles",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 27,
@@ -752,7 +710,7 @@
     ]
   },
   {
-    "id": "gtc-27-15",
+    "id": "gpp-061",
     "name": "Fancy Perfume Bottles",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 27,
@@ -761,7 +719,7 @@
     ]
   },
   {
-    "id": "gtc-27-16",
+    "id": "gpp-062",
     "name": "Fancy Perfume Bottles",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 27,
@@ -770,7 +728,7 @@
     ]
   },
   {
-    "id": "gtc-27-17",
+    "id": "gpp-063",
     "name": "Fancy Perfume Bottles",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 27,
@@ -779,7 +737,7 @@
     ]
   },
   {
-    "id": "gtc-27-18",
+    "id": "gpp-064",
     "name": "Fancy Perfume Bottles",
     "category": "Fancy Perfume Bottles",
     "sourcePage": 27,
@@ -788,7 +746,7 @@
     ]
   },
   {
-    "id": "gtc-33-01",
+    "id": "gpp-065",
     "name": "Fancy Perfume Caps",
     "category": "Fancy Perfume Caps",
     "sourcePage": 33,
@@ -797,7 +755,7 @@
     ]
   },
   {
-    "id": "gtc-33-02",
+    "id": "gpp-066",
     "name": "Fancy Perfume Caps",
     "category": "Fancy Perfume Caps",
     "sourcePage": 33,
@@ -806,7 +764,7 @@
     ]
   },
   {
-    "id": "gtc-33-03",
+    "id": "gpp-067",
     "name": "Fancy Perfume Caps",
     "category": "Fancy Perfume Caps",
     "sourcePage": 33,
@@ -815,7 +773,7 @@
     ]
   },
   {
-    "id": "gtc-33-04",
+    "id": "gpp-068",
     "name": "Fancy Perfume Caps",
     "category": "Fancy Perfume Caps",
     "sourcePage": 33,
@@ -824,7 +782,7 @@
     ]
   },
   {
-    "id": "gtc-33-05",
+    "id": "gpp-069",
     "name": "Fancy Perfume Caps",
     "category": "Fancy Perfume Caps",
     "sourcePage": 33,
@@ -833,7 +791,7 @@
     ]
   },
   {
-    "id": "gtc-33-06",
+    "id": "gpp-070",
     "name": "Fancy Perfume Caps",
     "category": "Fancy Perfume Caps",
     "sourcePage": 33,
@@ -842,7 +800,7 @@
     ]
   },
   {
-    "id": "gtc-33-07",
+    "id": "gpp-071",
     "name": "Fancy Perfume Caps",
     "category": "Fancy Perfume Caps",
     "sourcePage": 33,
@@ -851,16 +809,7 @@
     ]
   },
   {
-    "id": "gtc-33-08",
-    "name": "Fancy Perfume Caps",
-    "category": "Fancy Perfume Caps",
-    "sourcePage": 33,
-    "image": [
-      "/images/emerald.png"
-    ]
-  },
-  {
-    "id": "gtc-33-09",
+    "id": "gpp-072",
     "name": "Fancy Perfume Caps",
     "category": "Fancy Perfume Caps",
     "sourcePage": 33,
@@ -869,7 +818,7 @@
     ]
   },
   {
-    "id": "gtc-33-10",
+    "id": "gpp-073",
     "name": "Fancy Perfume Caps",
     "category": "Fancy Perfume Caps",
     "sourcePage": 33,
@@ -878,7 +827,7 @@
     ]
   },
   {
-    "id": "gtc-33-11",
+    "id": "gpp-074",
     "name": "Fancy Perfume Caps",
     "category": "Fancy Perfume Caps",
     "sourcePage": 33,
@@ -887,7 +836,7 @@
     ]
   },
   {
-    "id": "gtc-33-12",
+    "id": "gpp-075",
     "name": "Fancy Perfume Caps",
     "category": "Fancy Perfume Caps",
     "sourcePage": 33,
@@ -896,7 +845,7 @@
     ]
   },
   {
-    "id": "gtc-33-13",
+    "id": "gpp-076",
     "name": "Fancy Perfume Caps",
     "category": "Fancy Perfume Caps",
     "sourcePage": 33,
@@ -905,7 +854,7 @@
     ]
   },
   {
-    "id": "gtc-33-14",
+    "id": "gpp-077",
     "name": "Fancy Perfume Caps",
     "category": "Fancy Perfume Caps",
     "sourcePage": 33,
@@ -914,7 +863,7 @@
     ]
   },
   {
-    "id": "gtc-33-15",
+    "id": "gpp-078",
     "name": "Fancy Perfume Caps",
     "category": "Fancy Perfume Caps",
     "sourcePage": 33,
@@ -923,7 +872,7 @@
     ]
   },
   {
-    "id": "gtc-33-16",
+    "id": "gpp-079",
     "name": "Fancy Perfume Caps",
     "category": "Fancy Perfume Caps",
     "sourcePage": 33,
@@ -932,7 +881,7 @@
     ]
   },
   {
-    "id": "gtc-34-01",
+    "id": "gpp-080",
     "name": "Pet Balm Rollon",
     "category": "PET Bottles",
     "capacity": [
@@ -942,7 +891,7 @@
     "image": "/images/pet-balm-rollon.png"
   },
   {
-    "id": "gtc-34-02",
+    "id": "gpp-081",
     "name": "Boston with Pump",
     "category": "PET Bottles",
     "capacity": [
@@ -952,7 +901,7 @@
     "image": "/images/boston-pump.png"
   },
   {
-    "id": "gtc-34-03",
+    "id": "gpp-082",
     "name": "Agro",
     "category": "PET Bottles",
     "capacity": [
@@ -962,7 +911,7 @@
     "image": "/images/agro.png"
   },
   {
-    "id": "gtc-35-01",
+    "id": "gpp-083",
     "name": "Pet Bottle with Spray",
     "category": "PET Bottles",
     "capacity": [
@@ -971,5 +920,162 @@
     ],
     "sourcePage": 35,
     "image": "/images/pet-bottle-spray.png"
+  },
+  {
+    "id": "gpp-084",
+    "name": "Hourglass Perfume Box",
+    "category": "Packaging",
+    "image": [
+      "/images/box-hourglass.png"
+    ],
+    "colors": [
+      "Dark Brown"
+    ]
+  },
+  {
+    "id": "gpp-085",
+    "name": "Window Perfume Box",
+    "category": "Packaging",
+    "image": [
+      "/images/box-window.png",
+      "/images/box-window-open.png"
+    ],
+    "colors": [
+      "Green"
+    ]
+  },
+  {
+    "id": "gpp-086",
+    "name": "Classic Perfume Box",
+    "category": "Packaging",
+    "image": [
+      "/images/box-classic.png"
+    ],
+    "colors": [
+      "Pink"
+    ]
+  },
+  {
+    "id": "gpp-087",
+    "name": "Cylindrical Perfume Box",
+    "category": "Packaging",
+    "image": [
+      "/images/box-cylinder.png",
+      "/images/box-cylinder-open.png",
+      "/images/box-cylinder-top.png"
+    ],
+    "colors": [
+      "Orange"
+    ]
+  },
+  {
+    "id": "gpp-088",
+    "name": "Compartment Gift Box",
+    "category": "Packaging",
+    "image": [
+      "/images/box-gift.png",
+      "/images/box-gift-open.png"
+    ],
+    "colors": [
+      "Orange"
+    ]
+  },
+  {
+    "id": "gpp-089",
+    "name": "Gold Printed Perfume Box",
+    "category": "Packaging",
+    "image": [
+      "/images/box-printed.png",
+      "/images/box-printed-open.png"
+    ],
+    "colors": [
+      "Pink"
+    ]
+  },
+  {
+    "id": "gpp-090",
+    "name": "Classic Navy Perfume Box",
+    "category": "Packaging",
+    "image": [
+      "/images/box-navy.png"
+    ],
+    "colors": [
+      "Navy Blue"
+    ]
+  },
+  {
+    "id": "gpp-091",
+    "name": "Slim Perfume Box",
+    "category": "Packaging",
+    "image": [
+      "/images/box-orange.png"
+    ],
+    "colors": [
+      "Orange"
+    ]
+  },
+  {
+    "id": "gpp-092",
+    "name": "Mint Perfume Box",
+    "category": "Packaging",
+    "image": [
+      "/images/box-mint.png"
+    ],
+    "colors": [
+      "Mint Green"
+    ]
+  },
+  {
+    "id": "gpp-093",
+    "name": "Cream Perfume Box",
+    "category": "Packaging",
+    "image": [
+      "/images/box-cream.png"
+    ],
+    "colors": [
+      "Cream"
+    ]
+  },
+  {
+    "id": "gpp-094",
+    "name": "Measuring Beaker",
+    "category": "Perfumary Accessories",
+    "capacity": [
+      "50ml",
+      "100ml"
+    ],
+    "image": [
+      "/images/beaker-50.png",
+      "/images/beaker-100.png"
+    ]
+  },
+  {
+    "id": "gpp-095",
+    "name": "Measuring Cylinder",
+    "category": "Perfumary Accessories",
+    "capacity": [
+      "50ml",
+      "100ml"
+    ],
+    "image": [
+      "/images/cylinder-50.png",
+      "/images/cylinder-100.png"
+    ]
+  },
+  {
+    "id": "gpp-096",
+    "name": "Wash Bottle",
+    "category": "Perfumary Accessories",
+    "image": [
+      "/images/wash-bottle.png"
+    ]
+  },
+  {
+    "id": "gpp-097",
+    "name": "Packaging Film Roll",
+    "category": "Perfumary Accessories",
+    "image": [
+      "/images/film-roll.png"
+    ]
   }
 ]

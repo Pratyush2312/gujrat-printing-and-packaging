@@ -23,30 +23,23 @@ const categories = [
   { label: "Perfume Caps", value: "caps" },
   { label: "PET Bottles", value: "pet" },
   { label: "Packaging", value: "packaging" },
-  { label: "Perfumary Accessories", value: "perfumery-accessories" },
+  { label: "Perfumary Accessories", value: "perfumary-accessories" },
 ];
 
 // Match category labels from the extracted PDF data.
 const getCategory = (value = "") => {
   const text = String(value).toLowerCase();
-
   if (text.includes("1/2")) return "1-2ml";
-
   if (text.includes("5/15")) return "5-15ml";
-
   if (text.includes("20/30")) return "20-30ml";
-
   if (text.includes("50/60")) return "50-60ml";
-
   if (text.includes("100 ml")) return "100ml";
-
   if (text.includes("room")) return "room";
-
   if (text.includes("cap")) return "caps";
-
   if (text.includes("pet")) return "pet";
-
   if (text.includes("fancy")) return "fancy";
+  if (text.includes("packaging")) return "packaging";
+  if (text.includes("perfumary accessories")) return "perfumary-accessories";
 
   return "other";
 };
@@ -182,6 +175,11 @@ function ProductCard({ product, onView }) {
 
 function ProductModal({ product, onClose }) {
   const [activeIndex, setActiveIndex] = useState(0);
+  const [selectedColor, setSelectedColor] = useState("");
+  useEffect(() => {
+    setActiveIndex(0);
+  }, [product?.id]);
+
   useEffect(() => {
     if (!product) return;
 
@@ -201,7 +199,7 @@ function ProductModal({ product, onClose }) {
   }, [product, onClose]);
 
   if (!product) return null;
-  // Confirm the business WhatsApp number before publishing.
+
   const phone = "918240155462";
 
   const message = encodeURIComponent(
@@ -216,6 +214,14 @@ function ProductModal({ product, onClose }) {
       ? [product.image]
       : [];
 
+  const capacities = Array.isArray(product.capacity)
+    ? product.capacity.filter(Boolean)
+    : [];
+
+  const colors = Array.isArray(product.colors)
+    ? product.colors.filter(Boolean)
+    : [];
+
   const nextImage = () => {
     setActiveIndex((prev) => (prev + 1) % images.length);
   };
@@ -223,6 +229,7 @@ function ProductModal({ product, onClose }) {
   const prevImage = () => {
     setActiveIndex((prev) => (prev - 1 + images.length) % images.length);
   };
+
   return (
     <div
       className="fixed inset-0 z-[100] flex items-center justify-center bg-black/60 p-4"
@@ -233,79 +240,94 @@ function ProductModal({ product, onClose }) {
         role="dialog"
         aria-modal="true"
         aria-label={product.name}
-        className="relative grid max-h-[90vh] w-full max-w-[850px] grid-cols-1 overflow-y-auto bg-white md:grid-cols-2">
+        className="relative flex max-h-[90vh] w-full max-w-[850px] flex-col overflow-y-auto bg-white md:flex-row">
+        {/* Close button */}
         <button
+          type="button"
           onClick={onClose}
           aria-label="Close product details"
-          className="absolute right-4 top-4 z-10 flex h-9 w-9 items-center justify-center bg-white text-black hover:bg-brand-red hover:text-white transition-colors duration-150">
+          className="absolute right-4 top-4 z-20 flex h-9 w-9 cursor-pointer items-center justify-center bg-white text-black transition-colors duration-150 hover:bg-brand-red hover:text-white">
           <X size={20} />
         </button>
 
-        {images.length > 0 ? (
-          <div className="relative flex w-full flex-col items-center gap-4">
-            <div className="relative flex w-full items-center justify-center">
-              <img
-                src={images[activeIndex] || images[0]}
-                alt={product.name}
-                className="max-h-[380px] w-full object-contain"
-              />
+        {/* Product images */}
+        <div className="flex w-full shrink-0 flex-col items-center justify-center gap-4 p-6 md:w-1/2">
+          {images.length > 0 ? (
+            <>
+              <div className="relative flex w-full items-center justify-center">
+                <img
+                  src={images[activeIndex] || images[0]}
+                  alt={`${product.name} - ${activeIndex + 1}`}
+                  className="aspect-square max-h-[380px] w-full object-contain"
+                />
 
-              {images.length > 1 && (
-                <>
-                  <button
-                    type="button"
-                    onClick={prevImage}
-                    aria-label="Previous image"
-                    className="absolute left-2 flex size-9 cursor-pointer items-center justify-center border border-neutral-200 bg-white transition-colors hover:border-brand-red hover:text-brand-red">
-                    <ChevronLeft size={18} />
-                  </button>
+                {images.length > 1 && (
+                  <>
+                    <button
+                      type="button"
+                      onClick={prevImage}
+                      aria-label="Previous image"
+                      className="absolute left-2 flex size-9 cursor-pointer items-center justify-center border border-neutral-200 bg-white transition-colors hover:border-brand-red hover:text-brand-red">
+                      <ChevronLeft size={18} />
+                    </button>
 
-                  <button
-                    type="button"
-                    onClick={nextImage}
-                    aria-label="Next image"
-                    className="absolute right-2 flex size-9 cursor-pointer items-center justify-center border border-neutral-200 bg-white transition-colors hover:border-brand-red hover:text-brand-red">
-                    <ChevronRight size={18} />
-                  </button>
-                </>
-              )}
-            </div>
-
-            {/* Indicators */}
-            {images.length > 1 && (
-              <div className="flex items-center gap-2">
-                {images.map((_, index) => (
-                  <button
-                    key={index}
-                    type="button"
-                    onClick={() => setActiveIndex(index)}
-                    aria-label={`View image ${index + 1}`}
-                    className={`h-1.5 cursor-pointer transition-all duration-200 ${
-                      activeIndex === index
-                        ? "w-5 bg-brand-red"
-                        : "w-1.5 bg-neutral-300"
-                    }`}
-                  />
-                ))}
+                    <button
+                      type="button"
+                      onClick={nextImage}
+                      aria-label="Next image"
+                      className="absolute right-2 flex size-9 cursor-pointer items-center justify-center border border-neutral-200 bg-white transition-colors hover:border-brand-red hover:text-brand-red">
+                      <ChevronRight size={18} />
+                    </button>
+                  </>
+                )}
               </div>
-            )}
+
+              {/* Carousel indicators */}
+              {images.length > 1 && (
+                <div className="flex flex-wrap items-center justify-center gap-2">
+                  {images.map((_, index) => (
+                    <button
+                      key={index}
+                      type="button"
+                      onClick={() => setActiveIndex(index)}
+                      aria-label={`View image ${index + 1}`}
+                      aria-pressed={activeIndex === index}
+                      className={`h-1.5 cursor-pointer transition-all duration-200 ${
+                        activeIndex === index
+                          ? "w-5 bg-brand-red"
+                          : "w-1.5 bg-neutral-300"
+                      }`}
+                    />
+                  ))}
+                </div>
+              )}
+            </>
+          ) : (
+            <div className="flex aspect-square w-full items-center justify-center">
+              <Package size={50} className="text-[#CCC]" />
+            </div>
+          )}
+        </div>
+
+        {/* Product details */}
+        <div className="flex min-w-0 flex-1 flex-col justify-center gap-6 p-7 md:p-10">
+          {/* Heading */}
+          <div className="flex flex-col gap-3">
+            <span className="text-xs font-semibold uppercase tracking-[0.12em] text-brand-red">
+              Product Details
+            </span>
+
+            <h2 className="text-3xl font-semibold tracking-tight text-[#191919]">
+              {product.name}
+            </h2>
           </div>
-        ) : (
-          <Package size={50} className="text-[#CCC]" />
-        )}
 
-        <div className="flex flex-col justify-center p-7 md:p-10">
-          <span className="text-xs font-semibold uppercase tracking-[0.12em] text-brand-red">
-            Product Details
-          </span>
-
-          <h2 className="mt-4 text-3xl font-semibold tracking-tight text-[#191919]">
-            {product.name}
-          </h2>
-
-          <div className="mt-8 divide-y divide-[#E7E7E7] border-y border-[#E7E7E7]">
+          {/* Specifications */}
+          <div className="flex flex-col divide-y divide-[#E7E7E7] border-y border-[#E7E7E7]">
+            {/* Category */}
             <div className="flex justify-between gap-4 py-4 text-sm">
-              <span className="text-[#888]">Category</span>
+              <span className="shrink-0 text-[#888]">Category</span>
+
               <span className="text-right text-[#222]">
                 {categories.find((c) => c.value === product.categoryKey)
                   ?.label ||
@@ -314,44 +336,78 @@ function ProductModal({ product, onClose }) {
               </span>
             </div>
 
-            <div className="flex justify-between gap-4 py-4 text-sm">
-              <span className="text-[#888]">Capacity</span>
+            {/* Capacity */}
+            {capacities.length > 0 && (
+              <div className="flex items-start justify-between gap-4 py-4 text-sm">
+                <span className="shrink-0 text-[#888]">Capacity</span>
 
-              <div className="flex gap-2">
-                {product.capacity?.map((cap, index) => {
-                  return (
-                    <span key={index} className="text-[#222]">
-                      {cap || "On enquiry"}
+                <div className="flex flex-wrap justify-end gap-2">
+                  {capacities.map((cap, index) => (
+                    <span
+                      key={index}
+                      className="border border-[#E7E7E7] px-2.5 py-1 text-xs text-[#222]">
+                      {cap}
                     </span>
-                  );
-                })}
+                  ))}
+                </div>
               </div>
-            </div>
+            )}
+
+            {/* Colours */}
+            {colors.length > 0 && (
+              <div className="flex items-start justify-between gap-4 py-4 text-sm">
+                <span className="shrink-0 text-[#888]">Colours</span>
+
+                <div className="flex flex-wrap justify-end gap-2">
+                  {colors.map((color, index) => (
+                    <span
+                      onClick={() => setSelectedColor(color)}
+                      key={index}
+                      style={{
+                        backgroundColor:
+                          selectedColor === color ? "#B5121B" : "#ffffff",
+                        color: selectedColor === color ? "#ffffff" : "#222222",
+                        borderColor:
+                          selectedColor === color ? "#B5121B" : "#E7E7E7",
+                      }}
+                      className="border border-[#E7E7E7] px-2.5 py-1 text-xs text-[#222]">
+                      {color}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {/* Pricing */}
             <div className="flex justify-between gap-4 py-4 text-sm">
               <span className="text-[#888]">Pricing</span>
               <span className="text-[#222]">On request</span>
             </div>
           </div>
 
-          <p className="mt-6 text-sm leading-7 text-[#777]">
-            Contact us for wholesale pricing, availability, and further product
-            information.
-          </p>
-          <PositionAwareButton
-            fillColor="#B5121B"
-            textColor="#B5121B"
-            hoverTextColor="#ffffff"
-            duration={400}
-            className="position-button-whatsapp">
-            <a
-              href={`https://wa.me/${phone}?text=${message}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex gap-2">
-              Enquire on WhatsApp
-              <ArrowUpRight size={18} />
-            </a>
-          </PositionAwareButton>
+          {/* Enquiry */}
+          <div className="flex flex-col gap-4">
+            <p className="text-sm leading-7 text-[#777]">
+              Contact us for wholesale pricing, availability, and further
+              product information.
+            </p>
+
+            <PositionAwareButton
+              fillColor="#B5121B"
+              textColor="#B5121B"
+              hoverTextColor="#ffffff"
+              duration={400}
+              className="position-button-whatsapp">
+              <a
+                href={`https://wa.me/${phone}?text=${message}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2">
+                Enquire on WhatsApp
+                <ArrowUpRight size={18} />
+              </a>
+            </PositionAwareButton>
+          </div>
         </div>
       </div>
     </div>
@@ -407,7 +463,7 @@ export default function Catalogue() {
   return (
     <main className="min-h-screen bg-white text-[#191919]">
       {/* Page heading */}
-      <section className="border-b border-neutral-200 bg-white px-6 pb-8 pt-24 md:px-12 md:pt-28">
+      <section className="border-b border-neutral-200 bg-white px-6 pb-8 pt-24 md:px-12 md:pt-10">
         <div className="mx-auto flex max-w-[1400px] flex-col gap-5">
           <div className="flex items-center gap-3 text-xs text-neutral-500">
             <a href="/" className="transition-colors hover:text-brand-red">
