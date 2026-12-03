@@ -1041,8 +1041,8 @@
     "name": "Measuring Beaker",
     "category": "Perfumary Accessories",
     "capacity": [
-      "50ml",
-      "100ml"
+      "50ML",
+      "100ML"
     ],
     "image": [
       "/images/beaker-50.png",
@@ -1054,8 +1054,8 @@
     "name": "Measuring Cylinder",
     "category": "Perfumary Accessories",
     "capacity": [
-      "50ml",
-      "100ml"
+      "50ML",
+      "100ML"
     ],
     "image": [
       "/images/cylinder-50.png",
@@ -1076,6 +1076,83 @@
     "category": "Perfumary Accessories",
     "image": [
       "/images/film-roll.png"
+    ]
+  },
+  {
+    "id": "gpp-098",
+    "name": "Ajmal Bottle",
+    "category": "Attar Bottles",
+    "capacity": [
+      "12ML"
+    ],
+    "image": [
+      "/images/ajmal-bottle-e9bf0f1f275a4276b39ab763efdf1834.webp"
+    ]
+  },
+  {
+    "id": "gpp-099",
+    "name": "Attar Metal",
+    "category": "Attar Bottles",
+    "capacity": [
+      "24ML"
+    ],
+    "image": [
+      "/images/attar-metal-44ce562cce5d47e68b9de443b3fd6f0a.webp"
+    ]
+  },
+  {
+    "id": "gpp-100",
+    "name": "Attar Bottle",
+    "category": "Attar Bottles",
+    "image": [
+      "/images/attar-bottle-6e669612b8fb473b8f00503a55a62f06.webp"
+    ]
+  },
+  {
+    "id": "gpp-101",
+    "name": "Chirag",
+    "category": "Attar Bottles",
+    "capacity": [
+      "12ML"
+    ],
+    "image": [
+      "/images/chirag-11f935f04d0243b38386f0eeb29bece9.webp"
+    ]
+  },
+  {
+    "id": "gpp-102",
+    "name": "Solid Perfume Containers",
+    "category": "Perfume Containers",
+    "colors": [
+      "Silver",
+      "Black",
+      "White"
+    ],
+    "image": [
+      "/images/solid-perfume-containers-0241baaec14e4b15997b5c3f5fc941de.webp"
+    ]
+  },
+  {
+    "id": "gpp-103",
+    "name": "Pocket Perfume",
+    "category": "Pocket Perfume",
+    "colors": [
+      "Black",
+      "Transparent"
+    ],
+    "image": [
+      "/images/pocket-perfume-cff75cd834ae4265b493d7a8966d41c2.webp"
+    ]
+  },
+  {
+    "id": "gpp-104",
+    "name": "King Cap",
+    "category": "Attar Bottle Caps",
+    "colors": [
+      "Gold"
+    ],
+    "image": [
+      "/images/king-cap-cf40f0ff8db64c9d95e7bd8461e97242.webp"
     ]
   }
 ]

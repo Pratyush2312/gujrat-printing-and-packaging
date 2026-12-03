@@ -11,37 +11,15 @@ import {
 } from "lucide-react";
 import productsData from "../data/products.json";
 import { PositionAwareButton } from "tatva-ui";
-const categories = [
-  { label: "All Products", value: "all" },
-  { label: "1–2ml Testers", value: "1-2ml" },
-  { label: "5–15ml Bottles", value: "5-15ml" },
-  { label: "20–30ml Bottles", value: "20-30ml" },
-  { label: "50–60ml Bottles", value: "50-60ml" },
-  { label: "100ml Bottles", value: "100ml" },
-  { label: "Room Fresheners", value: "room" },
-  { label: "Fancy Perfume Bottles", value: "fancy" },
-  { label: "Perfume Caps", value: "caps" },
-  { label: "PET Bottles", value: "pet" },
-  { label: "Packaging", value: "packaging" },
-  { label: "Perfumary Accessories", value: "perfumary-accessories" },
-];
 
-// Match category labels from the extracted PDF data.
 const getCategory = (value = "") => {
-  const text = String(value).toLowerCase();
-  if (text.includes("1/2")) return "1-2ml";
-  if (text.includes("5/15")) return "5-15ml";
-  if (text.includes("20/30")) return "20-30ml";
-  if (text.includes("50/60")) return "50-60ml";
-  if (text.includes("100 ml")) return "100ml";
-  if (text.includes("room")) return "room";
-  if (text.includes("cap")) return "caps";
-  if (text.includes("pet")) return "pet";
-  if (text.includes("fancy")) return "fancy";
-  if (text.includes("packaging")) return "packaging";
-  if (text.includes("perfumary accessories")) return "perfumary-accessories";
-
-  return "other";
+  return (
+    String(value)
+      .toLowerCase()
+      .trim()
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-+|-+$/g, "") || "other"
+  );
 };
 
 const getCapacity = (product) => {
@@ -60,7 +38,20 @@ const products = (
   categoryKey: getCategory(product.category),
   image: product.image || product.imagePath || "",
 }));
-
+const categories = [
+  { label: "All Products", value: "all" },
+  ...Array.from(
+    new Map(
+      products.map((product) => [
+        product.categoryKey,
+        {
+          label: product.category?.trim() || "Other",
+          value: product.categoryKey,
+        },
+      ]),
+    ).values(),
+  ),
+];
 function ProductCard({ product, onView }) {
   const [activeIndex, setActiveIndex] = useState(0);
 
@@ -203,7 +194,7 @@ function ProductModal({ product, onClose }) {
   const phone = "918240155462";
 
   const message = encodeURIComponent(
-    `Hello, I would like to enquire about ${product.name}${
+    `Hello, I would like to enquire about ${product.name}${selectedColor ? `(${selectedColor})` : ""}${
       getCapacity(product) ? ` (${getCapacity(product)})` : ""
     }. Please share availability and wholesale pricing.`,
   );
