@@ -8,7 +8,7 @@ const Navbar = () => {
     <header className="absolute inset-x-0 top-0 z-50 border-b border-white/25 text-white">
       <div className="flex h-20 max-w-[1600px] items-center justify-between px-6 md:px-4">
         <a href="#" className="text-2xl font-black tracking-[-0.01em]">
-          Gujarat Printing and Packaging
+          Gujrat Printing and Packaging
         </a>
 
         <nav className="hidden items-center gap-10 text-[11px] font-semibold uppercase tracking-[0.16em] md:flex">
