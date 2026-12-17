@@ -49,6 +49,16 @@
       "Saffron",
       "Green",
       "Cyan",
+      "Dark Blue",
+      "Dark Pink",
+      "Golden",
+      "Light Pink",
+      "Red",
+      "Pink",
+      "Purple",
+      "Dark Green",
+      "Indigo",
+      "Light Purple",
       "Transparent"
     ],
     "capacity": [
@@ -62,6 +72,16 @@
       "/images/20-30ml-saffron.png",
       "/images/20-30ml-green.png",
       "/images/20-30ml-cyan.png",
+      "/images/20-30ml-dark-blue.png",
+      "/images/20-30ml-dark-pink.png",
+      "/images/20-30ml-golden.png",
+      "/images/20-30ml-light-pink.png",
+      "/images/20-30ml-red.png",
+      "/images/20-30ml-pink.png",
+      "/images/20-30ml-purple.png",
+      "/images/20-30ml-dark-green.png",
+      "/images/20-30ml-indigo.png",
+      "/images/20-30ml-light-purple.png",
       "/images/20-30ml-saab-transparent.png"
     ]
   },
@@ -1241,6 +1261,69 @@
     ],
     "image": [
       "/images/attar-bottle-b4d71470-9bdc-488f-9049-c2379e5ebc43.png"
+    ]
+  },
+  {
+    "id": "gpp-113",
+    "name": "Potli",
+    "category": "Packaging",
+    "image": [
+      "/images/blue-bag-2430fe3f1f094acb95f589a2f367e022.webp"
+    ]
+  },
+  {
+    "id": "gpp-114",
+    "name": "Attar Bottler",
+    "category": "Attar Bottles",
+    "capacity": [
+      "3ML"
+    ],
+    "image": [
+      "/images/attar-bottler-3c562d389af0452bad13e5a50e909ffb.webp"
+    ]
+  },
+  {
+    "id": "gpp-115",
+    "name": "Attar Bottle",
+    "category": "Attar Bottles",
+    "capacity": [
+      "3ML"
+    ],
+    "image": [
+      "/images/attar-bottle-48b90da615994afc877ea1be1db574d2.webp"
+    ]
+  },
+  {
+    "id": "gpp-116",
+    "name": "Attar Bottle",
+    "category": "Attar Bottles",
+    "capacity": [
+      "3ML"
+    ],
+    "image": [
+      "/images/attar-bottle-f71de3609ce54c628c59677b4a2d092e.webp"
+    ]
+  },
+  {
+    "id": "gpp-117",
+    "name": "Attar Bottle",
+    "category": "Attar Bottles",
+    "capacity": [
+      "3ML"
+    ],
+    "image": [
+      "/images/attar-bottle-5c0859b31b1943c8956d22585b324b4d.webp"
+    ]
+  },
+  {
+    "id": "gpp-118",
+    "name": "Attar Bottle",
+    "category": "Attar Bottles",
+    "capacity": [
+      "3ML"
+    ],
+    "image": [
+      "/images/attar-bottle-f6190f37b70e4804bcfb5b547b70bf36.webp"
     ]
   }
 ]
