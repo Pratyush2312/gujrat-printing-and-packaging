@@ -1594,5 +1594,21 @@
     "image": [
       "/images/attar-9b2018ad-16f6-4b77-9547-96103173cd76.png"
     ]
+  },
+  {
+    "id": "gpp-141",
+    "name": "Attar Bottle",
+    "category": "Attar Bottles",
+    "image": [
+      "/images/golden-peacock.jpeg"
+    ]
+  },
+  {
+    "id": "gpp-142",
+    "name": "Attar Bottle",
+    "category": "Attar Bottles",
+    "image": [
+      "/images/golden-attar.jpeg"
+    ]
   }
 ]
