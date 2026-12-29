@@ -1,4 +1,3 @@
-
 name: Deploy to Hostinger
 
 on:
@@ -17,10 +16,10 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
           node-version: 22
           cache: npm
@@ -34,6 +33,11 @@ jobs:
         working-directory: client
         run: npm run build
 
+      - name: Verify build output
+        run: |
+          test -f client/dist/index.html
+          ls -la client/dist
+
       - name: Deploy to Hostinger
         uses: SamKirkland/FTP-Deploy-Action@v4.3.6
         with:
@@ -44,4 +48,6 @@ jobs:
           port: 21
           local-dir: client/dist/
           server-dir: ${{ secrets.FTP_SERVER_DIR }}
-          state-name: .ftp-deploy-sync-state-v2.json
+          state-name: .ftp-deploy-sync-state-v3.json
+          log-level: verbose
+          timeout: 120000
