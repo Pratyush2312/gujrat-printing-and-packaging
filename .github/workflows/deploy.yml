@@ -44,3 +44,4 @@ jobs:
           port: 21
           local-dir: client/dist/
           server-dir: ${{ secrets.FTP_SERVER_DIR }}
+          state-name: .ftp-deploy-sync-state-v2.json
