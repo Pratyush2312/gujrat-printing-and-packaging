@@ -1772,5 +1772,27 @@
     "image": [
       "/images/golden-spray.png"
     ]
+  },
+  {
+    "id": "gpp-155",
+    "name": "Charlie",
+    "category": "10ML",
+    "capacity": [
+      "10ML"
+    ],
+    "image": [
+      "/images/10ml.jpeg"
+    ]
+  },
+  {
+    "id": "gpp-156",
+    "name": "Spiral",
+    "category": "20/30 ml Bottles",
+    "capacity": [
+      "20ML"
+    ],
+    "image": [
+      "/images/spiral.jpeg"
+    ]
   }
 ]

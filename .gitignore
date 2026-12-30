@@ -24,3 +24,7 @@ dist-ssr
 *.sw?
 
 product-studio/
+# Generated build files
+client/dist.zip
+client/dist/
+
